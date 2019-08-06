@@ -1,4 +1,4 @@
-[Introduction. What does it do?](/Introduction)
+[Introduction. What does it do?](/monetha/platform/wiki/Introduction)
 
 Design and Technology
 * Rest API
