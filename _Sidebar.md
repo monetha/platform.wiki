@@ -1,4 +1,4 @@
-[Home](#Home)
+[Home](/)
 
 Design and Technology
 * Rest API
