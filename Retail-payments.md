@@ -1,1 +1,2 @@
-# Retail payments
+## Cashier management
+## Cashier payments
