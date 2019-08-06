@@ -2,12 +2,12 @@
 
 [Introduction. What does it do?](/monetha/platform/wiki/Introduction)
 
-Design and Technology
+[Design and Technology](/monetha/platform/wiki/Design-and-Technology)
 * Rest API
 * Smart contracts
 * Plugins and Integrations
 
-Main Features
+[Main Features](/monetha/platform/wiki/Main-Features)
 * Authorization
 * Shareable Reputation Identity
 * Wallet
@@ -16,4 +16,4 @@ Main Features
 * Retail payments
 * Dashboard and Reports
 
-Examples
+[Examples](/monetha/platform/wiki/Examples)
