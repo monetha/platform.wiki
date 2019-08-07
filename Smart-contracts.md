@@ -12,6 +12,12 @@
 You can find more information about decentralized payment layer in [payment-contracts](/monetha/payment-contracts) repository.
 
 ## Loyalty Contracts
-
+* **IMonethaVoucher.sol** - Contract that stores total number of vouchers in shared pool.
+* **MonethaClaimHandler.sol** - Handles disputes/claims creation, acceptance, resolution and confirmation for deals.
+* **MonethaTokenHoldersProgram.sol** - Holders of MTH tokens can participate in the program, it is necessary to buy vouchers for the Ether available in the contract. 1/3 of Monetha's revenue will be transferred to this contract to buy the Monetha vouchers.
+* **MonethaUsers.sol** - stores basic user information, i.e. his nickname and reputation score.
+* **MonethaUsersClaimHandler.sol** - contract is a calling contract, which is used to update the storage contract MonethaUsersClaimStorage.
+* **MonethaUsersClaimStorage.sol** - is a storage contract. It will be used by MonethaUsersClaimHandler to update and delete user claim. 
+* **MonethaVoucher.sol** - handles voucher logic.
 
 You can find more information about decentralized loyalty solution in [loyalty-contracts](/monetha/loyalty-contracts) repository.
