@@ -22,6 +22,6 @@ You can find more information about decentralized payment layer in [payment-cont
 
 You can find more information about decentralized loyalty solution in [loyalty-contracts](/monetha/loyalty-contracts) repository.
 
-## Loyalty Contracts
+## Reputation Contracts
 
 You can find more information about decentralized reputation framework in [reputation-contracts](/monetha/reputation-contracts) repository.
