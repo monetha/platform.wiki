@@ -8,3 +8,7 @@
 * **MonethaSupportedTokens.sol** - MonethaSupportedTokens stores all erc20 token supported by Monetha.
 * **PaymentProcessor.sol** - Each Merchant has one PaymentProcessor that ensure payment and order processing with Trust and Reputation.
 * **PrivatePaymentProcessor.sol** - Each Merchant has one PrivatePaymentProcessor that ensure cheep payment and order processing with Trust and Reputation.
+
+You can find more information about Decentralized Payment Layer in [payment-contracts](/monetha/payment-contracts) repository.
+
+## Payment Contracts
