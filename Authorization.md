@@ -1,3 +1,4 @@
+# Authorize from API
 ## SignUp
 
 SignUp is required for new user. If user is already registered, SignIn method should be called.
@@ -74,6 +75,7 @@ curl -X POST \
 }'
 ```
 
-Login from web app: [www.monetha.io/user/login](https://www.monetha.io/user/login)
-Login from android app: [android store](https://play.google.com/store/apps/details?id=com.monetha.app)
-Login from iOS app: [iOS store](https://apps.apple.com/app/id1351311808)
+# Authorize from APP
+* Login from web app: [www.monetha.io/user/login](https://www.monetha.io/user/login)
+* Login from android app: [android store](https://play.google.com/store/apps/details?id=com.monetha.app)
+* Login from iOS app: [iOS store](https://apps.apple.com/app/id1351311808)
