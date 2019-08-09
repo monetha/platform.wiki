@@ -73,3 +73,7 @@ curl -X POST \
   "verification_code": "RECEIVED_SMS_CODE"
 }'
 ```
+
+Login from web app: [www.monetha.io/user/login](https://www.monetha.io/user/login)
+Login from android app: [android store](https://play.google.com/store/apps/details?id=com.monetha.app)
+Login from iOS app: [iOS store](https://apps.apple.com/app/id1351311808)
