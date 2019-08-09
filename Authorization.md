@@ -9,7 +9,7 @@ curl -X POST \
   -d '{
 	"country_code_iso": "LT", 
 	"country_code": "370",  
-	"phone_number": "PHONE_NUMBER",  
+	"phone_number": "68086090",  
 	"device_id": "DEVICE_ID",
 	"device_os": "android"
 }'
@@ -44,12 +44,12 @@ Response:
         "first_name": "",
         "action_pts": 0,
         "client_id": null,
-        "country_code": "0001",
+        "country_code": "370",
         "device_id": null,
         "is_email_verified": false,
         "is_kyced": false,
         "merchant_id": null,
-        "phone_number": "63445473628095",
+        "phone_number": "68086090",
         "rating_pts": 0,
         "signed_deals_count": 0,
         "user_id": "1889d6d5-dcfc-4ffd-ad04-99030dc13f25",
