@@ -65,7 +65,7 @@ User is registered, `auth_token` now can be used in [Monetha Rest API](monetha/p
 In case you are returning user call `users/signin` request
 ```
 curl -X POST \
-  https://api.monetha.io/mth/v1/users/signin\
+  https://api.monetha.io/mth/v1/users/signin \
   -H 'Accept-Encoding: gzip, deflate' \
   -H 'Content-Type: application/json' \
   -d '{
