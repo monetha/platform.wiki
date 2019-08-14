@@ -216,21 +216,21 @@ For more details see [Authorization](/monetha/platform/wiki/Authorization) secti
 
 | Method | Endpoint | Description |
 |------- | -------- | ----------- |
+| GET |  [/rates/ticker](https://api.monetha.io/mth-gateway/v1/docs#tag/CurrencyConversion) | Get all currencies rates   |
 | PUT |  [/exchange/{merchant_id}/keys](https://api.monetha.io/mth-gateway/v1/docs#operation/SetKrakenAPIKeys) | Set Kraken API keys  |
 | GET |  [/exchange/{merchant_id}/orders](https://api.monetha.io/mth-gateway/v1/docs#operation/GetExchangeOrders) | Get all exchange orders  |
 | GET |  [/exchange/{merchant_id}/settings](https://api.monetha.io/mth-gateway/v1/docs#operation/GetExchangeSettings) | Get exchange settings to fiat  |
 | PUT |  [/exchange/{merchant_id}/settings](https://api.monetha.io/mth-gateway/v1/docs#operation/UpdateExchangeSettings) | Create or update exchange settings to fiat  |
 | DELETE |  [/exchange/{merchant_id}/settings](https://api.monetha.io/mth-gateway/v1/docs#operation/DeleteExchangeSettings) | Delete exchange settings to fiat  |
-| GET |  [/rates/ticker](https://api.monetha.io/mth-gateway/v1/docs#tag/CurrencyConversion) | Get all currencies rates   |
 
 #### Withdrawal
 
 | Method | Endpoint | Description |
 |------- | -------- | ----------- |
+| GET |  [/exchange/{merchant_id}/withdrawals](https://api.monetha.io/mth-gateway/v1/docs#operation/GetWithdrawalOrders) | Get all withdrawal orders  |
 | GET |  [/exchange/{merchant_id}/withdrawal/settings ](https://api.monetha.io/mth-gateway/v1/docs#operation/GetWithdrawalSettings) | Get withdrawal settings for fiat  |
 | PUT |  [/exchange/{merchant_id}/withdrawal/settings ](https://api.monetha.io/mth-gateway/v1/docs#operation/UpdateWithdrawalSettings) | Create or update withdrawal settings for fiat  |
 | DELETE |  [/exchange/{merchant_id}/withdrawal/settings](https://api.monetha.io/mth-gateway/v1/docs#operation/DeleteWithdrawalSettings) | Delete withdrawal settings for fiat  |
-| GET |  [/exchange/{merchant_id}/withdrawals](https://api.monetha.io/mth-gateway/v1/docs#operation/GetWithdrawalOrders) | Get all withdrawal orders  |
 
 #### Payments
 
@@ -247,10 +247,10 @@ For more details see [Authorization](/monetha/platform/wiki/Authorization) secti
 
 | Method | Endpoint | Description |
 |------- | -------- | ----------- |
-| GET |  [/token_exchange/{merchant_id}/deposit_address ](https://api.monetha.io/mth-gateway/v1/docs#operation/GetBinanceDepositAddress) | Get Binance Deposit Address |
-| PUT |  [/token_exchange/{merchant_id}/keys](https://api.monetha.io/mth-gateway/v1/docs#operation/SetBinanceAPIKeys) | Set Binance API keys  |
-| GET |  [/token_exchange/{merchant_id}/orders](https://api.monetha.io/mth-gateway/v1/docs#operation/GetTokenExchangeOrders) | Get all token exchange orders  |
+| GET |  [/tokens](https://api.monetha.io/mth-gateway/v1/docs#operation/GetTokensList) | Get all supported tokens   |
 | GET |  [/token_exchange/{merchant_id}/settings](https://api.monetha.io/mth-gateway/v1/docs#operation/GetTokenExchangeSettings) | Get token exchange settings  |
 | PUT |  [/token_exchange/{merchant_id}/settings](https://api.monetha.io/mth-gateway/v1/docs#operation/UpdateTokenExchangeSettings) | Create or update token exchange settings  |
 | DELETE |  [/token_exchange/{merchant_id}/settings](https://api.monetha.io/mth-gateway/v1/docs#operation/DeleteTokenExchangeSettings) | Delete token exchange settings  |
-| GET |  [/tokens](https://api.monetha.io/mth-gateway/v1/docs#operation/GetTokensList) | Get all supported tokens   |
+| GET |  [/token_exchange/{merchant_id}/deposit_address ](https://api.monetha.io/mth-gateway/v1/docs#operation/GetBinanceDepositAddress) | Get Binance Deposit Address |
+| PUT |  [/token_exchange/{merchant_id}/keys](https://api.monetha.io/mth-gateway/v1/docs#operation/SetBinanceAPIKeys) | Set Binance API keys  |
+| GET |  [/token_exchange/{merchant_id}/orders](https://api.monetha.io/mth-gateway/v1/docs#operation/GetTokenExchangeOrders) | Get all token exchange orders  |
