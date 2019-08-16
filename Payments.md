@@ -2,7 +2,25 @@ Before enabling payments user must be registered in the Monetha platform. See [A
 ## Enable
 The easiest way to enable e-commerce payments is in our [web app](https://www.monetha.io/user/payments). You will need to fill this form and wait for confirmation. 
 
+Second way is to use Monetha [API](/monetha/platform/wiki/Rest-API)
 
+Request:
+```
+curl -X POST \
+  https://api.monetha.io/mth/v1/users/payments/enable \
+  -H 'Accept: */*' \
+  -H 'Accept-Encoding: gzip, deflate' \
+  -H 'Authorization: <AUTHORIZATION_TOKEN>' \
+  -H 'Cache-Control: no-cache' \
+  -H 'Content-Type: application/json' \
+  -d '{
+    "company_code": "<company_code>",
+    "company_name": "<company_name>",
+    "company_registration_address": "<company_registration_address>",
+    "name": "<name>",
+    "wallet_address": "<recommended to provide monetha wallet address>"
+}'
+```
 
 ### Crypto
 ### Fiat
