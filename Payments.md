@@ -1,4 +1,6 @@
+Before enabling payments user must be registered in Monetha platform. See
 ## Enable
+
 ### Crypto
 ### Fiat
 ## Orders Management
