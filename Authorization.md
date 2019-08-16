@@ -59,7 +59,7 @@ Response:
     }
 }
 ```
-User is registered, `auth_token` now can be used in [Monetha Rest API](monetha/platform/wiki/Rest-API)
+User is registered, `auth_token` now can be used in [Monetha Rest API](/monetha/platform/wiki/Rest-API)
 
 ## SignIn
 
