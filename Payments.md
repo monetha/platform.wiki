@@ -24,6 +24,9 @@ curl -X POST \
 ```
 ### Fiat
 ## Orders Management
+To access orders login to [web app](https://www.monetha.io/user/orders)
 ## Manage
 ## Exchange to Fiat. Conversion and Withdrawal
+For automatic crypto exchange to fiat, setup exchange settings in [web app](https://www.monetha.io/user/exchange)
 ## ERC20 exchange to ETH
+To exchange ERC20 tokens to ether setup token exchange [settings](https://www.monetha.io/user/token-exchange)
