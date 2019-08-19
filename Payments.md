@@ -23,9 +23,12 @@ curl -X POST \
 }'
 ```
 ### Fiat
+After enabling Crypto payments user can enable fiat payments in [web app](https://www.monetha.io/user/payments) last payments section.
+
 ## Orders Management
 To access orders login to [web app](https://www.monetha.io/user/orders)
 ## Manage
+
 ## Exchange to Fiat. Conversion and Withdrawal
 For automatic crypto exchange to fiat, setup exchange settings in [web app](https://www.monetha.io/user/exchange)
 ## ERC20 exchange to ETH
