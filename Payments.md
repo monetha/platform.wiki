@@ -23,7 +23,7 @@ curl -X POST \
 }'
 ```
 ### Fiat
-After enabling Crypto payments user can enable fiat payments in [web app](https://www.monetha.io/user/payments) last payments section.
+After enabling Crypto payments user can enable fiat payments in merchant [cabinet](https://www.monetha.io/user/payments) payments section.
 
 ## Orders Management
 To access orders login to [web app](https://www.monetha.io/user/orders)
