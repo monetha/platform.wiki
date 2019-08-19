@@ -51,3 +51,5 @@ curl -X POST \
 ```
 
 ## Enabling in-app direct payments
+
+Enable direct payments in [app](https://www.monetha.io/get) deal settings section. 
