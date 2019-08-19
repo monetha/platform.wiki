@@ -5,6 +5,27 @@ If you have found a public deal on the web, you can press "I'm interested" – t
 
 You can find all public deals in Monetha deals [listing](https://www.monetha.io/deals).
 
+Use Monetha [app](https://www.monetha.io/get) or [web](https://www.monetha.io/user/deals) to create public deal.
+
+Or via Rest API:
+
+```
+curl -X POST \
+  https://api.monetha.io/mth/v1/deals \
+  -H 'Authorization: <TOKEN>' \
+  -H 'Content-Type: application/json' \
+  -d '{
+  "deal_type": "goods",
+  "seller_id": "<YOUR_ID",
+  "total": 1.12,
+  "currency": "EUR",
+  "title": "<TITLE>",
+  "description": "<DESCRIPTION>" ,
+  "condition": "used",
+  "is_defected": false
+}'
+```
+
 ## Private deals
 
 ## Enabling in-app direct payments
