@@ -25,6 +25,4 @@ curl -X POST \
   -H 'mth-passphrase: <base64encodePASSWORD>'
 ```
 
-## Enabling in-app direct payments
-
 
