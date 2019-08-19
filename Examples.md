@@ -2,7 +2,7 @@
 * Merchant cabinet and login - [www.monetha.io/user/login](https://www.monetha.io/user/login)
 * Retail cashier login - [www.monetha.io/retail/login](https://www.monetha.io/retail/login)
 ## Android Application
-* Monetha digital identity app in android store - 
+* Monetha digital identity app in android store - [https://play.google.com/store/apps/details?id=com.monetha.app](https://play.google.com/store/apps/details?id=com.monetha.app)
 ## iOS Application
 * Monetha digital identity app in iOS store - 
 ## Sandbox env
