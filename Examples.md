@@ -10,3 +10,4 @@
 * Retail cashier login - [www.staging.monetha.io/retail/login](https://www.staging.monetha.io/retail/login)
 * Mobile Rest API -  [https://api.staging.monetha.io/mth](https://api.staging.monetha.io/mth/v1/docs)
 * Gateway Rest API -  [https://api.staging.monetha.io/mth-gateway](https://api.staging.monetha.io/mth-gateway/v1/docs)
+* Demonstration store - [www.shop-sandbox.monetha.io](https://shop-sandbox.monetha.io/)
