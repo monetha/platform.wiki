@@ -131,53 +131,50 @@ For more details see [Authorization](/monetha/platform/wiki/Authorization) secti
 
 | Method | Endpoint | Description |
 |------- | -------- | ----------- |
-| POST |  [/bluesnap/webhook/{merchant_id}](https://api.monetha.io/mth-gateway/v1/docs#operation/ReceiveBlueSnapNotification) | Receives BlueSnap notifications for specific merchant  |
-| GET |  [/merchants](https://api.monetha.io/mth-gateway/v1/docs#operation/GetMerchants) | Get merchants  |
 | POST |  [/merchants](https://api.monetha.io/mth-gateway/v1/docs#operation/AddMerchant) | Adds new merchant  |
+| GET |  [/merchants](https://api.monetha.io/mth-gateway/v1/docs#operation/GetMerchants) | Get merchants  |
 | GET |  [/merchants/count](https://api.monetha.io/mth-gateway/v1/docs#operation/GetMerchantsCount) | Get merchants count  |
-| GET |  [/merchants/me/cashiers](https://api.monetha.io/mth-gateway/v1/docs#operation/GetMerchantsCashiers) | Gets merchant's cashiers  |
-| POST |  [/merchants/me/cashiers](https://api.monetha.io/mth-gateway/v1/docs#operation/CreateCashier) | Creates cashier for merchant |
-| DELETE |  [/merchants/me/cashiers/{cashier_id}](https://api.monetha.io/mth-gateway/v1/docs#operation/DeleteCashier) | Deletes cashier by ID  |
-| POST |  [/merchants/me/cashiers/{cashier_id}/reset](https://api.monetha.io/mth-gateway/v1/docs#operation/ResetCashierPassword) | Resets cashier password  |
-| POST |  [/merchants/offer_auth](https://api.monetha.io/mth-gateway/v1/docs#operation/PrepareMerchantOfferWithAuth) | Prepares merchant offer by requiring Authorization header |
 | GET |  [/merchants/{id}](https://api.monetha.io/mth-gateway/v1/docs#operation/GetMerchant) | Gets merchant by ID |
 | PUT |  [/merchants/{id}](https://api.monetha.io/mth-gateway/v1/docs#operation/UpdateMerchant) | Updates merchant   |
+| POST |  [/merchants/{id}/api_key/generate](https://api.monetha.io/mth-gateway/v1/docs#operation/GenerateMerchantApiKey) | Generates and saves to DB merchant's mth api key  |
 | GET |  [/merchants/{id}/api_key](https://api.monetha.io/mth-gateway/v1/docs#operation/GetMerchantApiKey) | Gets merchant's mth api key  |
 | DELETE |  [/merchants/{id}/api_key](https://api.monetha.io/mth-gateway/v1/docs#operation/DeleteMerchantApiKey) | Deletes merchant's mth api key  |
-| POST |  [/merchants/{id}/api_key/generate](https://api.monetha.io/mth-gateway/v1/docs#operation/GenerateMerchantApiKey) | Generates and saves to DB merchant's mth api key  |
-| GET |  [/merchants/{id}/fiat_currencies](https://api.monetha.io/mth-gateway/v1/docs#operation/GetMerchantFiatCurrencies) | Gets merchant's supported FIAT currencies in retail  |
-| PUT |  [/merchants/{id}/fiat_currencies](https://api.monetha.io/mth-gateway/v1/docs#operation/UpdateMerchantFiatCurrencies) | Updates merchant's supported FIAT currencies in retail  |
+| POST |  [/merchants/offer_auth](https://api.monetha.io/mth-gateway/v1/docs#operation/PrepareMerchantOfferWithAuth) | Prepares merchant offer by requiring Authorization header |
 | GET |  [/merchants/{id}/secret](https://api.monetha.io/mth-gateway/v1/docs#operation/GetMerchantSecret) | Gets merchant's secret  |
-| GET |  [/merchants/{id}/vat](https://api.monetha.io/mth-gateway/v1/docs#operation/GetMerchantVat) | Gets merchant's VAT used retail  |
-| PUT |  [/merchants/{id}/vat](https://api.monetha.io/mth-gateway/v1/docs#operation/UpdateMerchantVat) | Updates merchant's VAT  |
+| POST |  [/merchants/{merchant_id}/payments/enable ](https://api.monetha.io/mth-gateway/v1/docs#operation/EnableEscrowPayments) | Enables escrow payments  |
 | POST |  [/merchants/{merchant_id}/fiat_payments/enable](https://api.monetha.io/mth-gateway/v1/docs#operation/EnableMerchantFiatPayments) | Enables fiat payments  |
 | GET |  [/merchants/{merchant_id}/fiat_payments/keys](https://api.monetha.io/mth-gateway/v1/docs#operation/GetFiatPaymentsKeys) | Gets fiat payments api username for merchant  |
 | PUT |  [/merchants/{merchant_id}/fiat_payments/keys](https://api.monetha.io/mth-gateway/v1/docs#operation/SetFiatPaymentsKeys) | Sets fiat payments api crediantials for merchant  |
 | DELETE |  [/merchants/{merchant_id}/fiat_payments/keys ](https://api.monetha.io/mth-gateway/v1/docs#operation/DeleteFiatPaymentsKeys) | Deletes fiat payments api crediantials for merchant  |
-| POST |  [/merchants/{merchant_id}/payments/enable ](https://api.monetha.io/mth-gateway/v1/docs#operation/EnableEscrowPayments) | Enables escrow payments  |
+| GET |  [/merchants/{id}/vat](https://api.monetha.io/mth-gateway/v1/docs#operation/GetMerchantVat) | Gets merchant's VAT used retail  |
+| PUT |  [/merchants/{id}/vat](https://api.monetha.io/mth-gateway/v1/docs#operation/UpdateMerchantVat) | Updates merchant's VAT  |
 | GET |  [/merchants/{merchant_id}/tokens](https://api.monetha.io/mth-gateway/v1/docs#operation/GetMerchantTokens) | Gets merchant's supported tokens  |
 | PUT |  [/merchants/{merchant_id}/tokens](https://api.monetha.io/mth-gateway/v1/docs#operation/UpdateMerchantTokens) | Updates merchant's supported tokens  |
+| GET |  [/merchants/{id}/fiat_currencies](https://api.monetha.io/mth-gateway/v1/docs#operation/GetMerchantFiatCurrencies) | Gets merchant's supported FIAT currencies in retail  |
+| PUT |  [/merchants/{id}/fiat_currencies](https://api.monetha.io/mth-gateway/v1/docs#operation/UpdateMerchantFiatCurrencies) | Updates merchant's supported FIAT currencies in retail  |
 
-#### Cashiers
+#### Retail
 
 | Method | Endpoint | Description |
 |------- | -------- | ----------- |
-| POST |  [/cashiers/auth](https://api.monetha.io/mth-gateway/v1/docs#operation/ExtendCashierAuthorization) | Authenticate and prolong  |
+| POST |  [/merchants/me/cashiers](https://api.monetha.io/mth-gateway/v1/docs#operation/CreateCashier) | Creates cashier for merchant |
+| GET |  [/merchants/me/cashiers](https://api.monetha.io/mth-gateway/v1/docs#operation/GetMerchantsCashiers) | Gets merchant's cashiers  |
 | GET |  [/cashiers/me](https://api.monetha.io/mth-gateway/v1/docs#operation/GetCashier) | Get cashier  |
 | POST |  [/cashiers/signin](https://api.monetha.io/mth-gateway/v1/docs#operation/CashierSignin) | Signs in cashier  |
+| POST |  [/cashiers/auth](https://api.monetha.io/mth-gateway/v1/docs#operation/ExtendCashierAuthorization) | Authenticate and prolong  |
+| GET |  [/cashiers/{id}/orders](https://api.monetha.io/mth-gateway/v1/docs#operation/GetCashierOrders) | Gets cashier's orders using limit and offset  |
+| POST |  [/merchants/me/cashiers/{cashier_id}/reset](https://api.monetha.io/mth-gateway/v1/docs#operation/ResetCashierPassword) | Resets cashier password  |
+| DELETE |  [/merchants/me/cashiers/{cashier_id}](https://api.monetha.io/mth-gateway/v1/docs#operation/DeleteCashier) | Deletes cashier by ID  |
 
 #### Orders
 
 | Method | Endpoint | Description |
 |------- | -------- | ----------- |
-| GET |  [/cashiers/{id}/orders](https://api.monetha.io/mth-gateway/v1/docs#operation/GetCashierOrders) | Gets cashier's orders using limit and offset  |
-| GET |  [/clients/{id}/orders](https://api.monetha.io/mth-gateway/v1/docs#operation/GetClientOrders) | Gets client's orders using limit and offset  |
-| GET |  [/clients/{id}/orders/{order_id}](https://api.monetha.io/mth-gateway/v1/docs#operation/GetClientOrder) | Gets client's order  |
-| GET |  [/merchants/{id}/orders](https://api.monetha.io/mth-gateway/v1/docs#operation/GetMerchantOrders) | Gets merchant's orders using limit and offset  |
-| GET |  [/merchants/{id}/orders/{order_id}](https://api.monetha.io/mth-gateway/v1/docs#operation/GetMerchantOrder) | Gets merchant's order  |
 | GET |  [/orders](https://api.monetha.io/mth-gateway/v1/docs#operation/GetOrders) | Gets orders using limit and offset  |
 | PUT |  [/orders](https://api.monetha.io/mth-gateway/v1/docs#operation/UpdateOrder) | Updates an existing order  |
 | POST |  [/orders](https://api.monetha.io/mth-gateway/v1/docs#operation/AddOrder) | Creates (adds) a new order  |
+| GET |  [/merchants/{id}/orders](https://api.monetha.io/mth-gateway/v1/docs#operation/GetMerchantOrders) | Gets merchant's orders using limit and offset  |
+| GET |  [/merchants/{id}/orders/{order_id}](https://api.monetha.io/mth-gateway/v1/docs#operation/GetMerchantOrder) | Gets merchant's order  |
 | GET |  [/orders/{hash}](https://api.monetha.io/mth-gateway/v1/docs#operation/GetOrderByHash) | Returns the order for given hash  |
 | PATCH |  [/orders/{hash}](https://api.monetha.io/mth-gateway/v1/docs#operation/PatchOrder) | Updates an existing order's discount and currency  |
 | PUT |  [/orders/{hash}/currency](https://api.monetha.io/mth-gateway/v1/docs#operation/UpdateOrdersCurrency) | Updates an existing order's fiat or crypto currency  |
@@ -196,6 +193,8 @@ For more details see [Authorization](/monetha/platform/wiki/Authorization) secti
 |------- | -------- | ----------- |
 | POST |  [/clients](https://api.monetha.io/mth-gateway/v1/docs#operation/CreateClient) | Create a client with provided information  |
 | GET |  [/clients/{id}](https://api.monetha.io/mth-gateway/v1/docs#operation/GetClientByID) | Gets client by ID  |
+| GET |  [/clients/{id}/orders](https://api.monetha.io/mth-gateway/v1/docs#operation/GetClientOrders) | Gets client's orders using limit and offset  |
+| GET |  [/clients/{id}/orders/{order_id}](https://api.monetha.io/mth-gateway/v1/docs#operation/GetClientOrder) | Gets client's order  |
 | POST |  [/clients/{id}/wallets](https://api.monetha.io/mth-gateway/v1/docs#operation/CreateClientWallet) | Create a client's wallet with provided information  |
 | GET |  [/clients/{wallet_address}/tx_data](https://api.monetha.io/mth-gateway/v1/docs#operation/GetWhitelistingCostTransactionData) | Gets raw tx data (JWT) for covering whitelisting cost  |
 | POST |  [/clients/{wallet_address}/tx_data/submit](https://api.monetha.io/mth-gateway/v1/docs#operation/SubmitWhitelistingCostTransactionData) | Submits full tx data (JWT) for covering whitelisting cost  |
@@ -207,10 +206,10 @@ For more details see [Authorization](/monetha/platform/wiki/Authorization) secti
 | GET |  [/deals](https://api.monetha.io/mth-gateway/v1/docs#operation/GetDeals) | Gets deals  |
 | PUT |  [/deals](https://api.monetha.io/mth-gateway/v1/docs#operation/UpdateDeal) | Updates deal  |
 | POST |  [/deals](https://api.monetha.io/mth-gateway/v1/docs#operation/AddDeal) | Adds deal  |
-| GET |  [/deals/execute](https://api.monetha.io/mth-gateway/v1/docs#operation/CreateOrderFromTokenQuery) | Creates order from JWT data in query param  |
-| POST |  [/deals/execute](https://api.monetha.io/mth-gateway/v1/docs#operation/CreateOrderFromToken) | Creates order from JWT data  |
 | GET |  [/deals/{id}](https://api.monetha.io/mth-gateway/v1/docs#operation/GetDeal) | Gets deal by ID  |
 | DELETE |  [/deals/{id}](https://api.monetha.io/mth-gateway/v1/docs#operation/DeleteDeal) | Deletes deal  |
+| GET |  [/deals/execute](https://api.monetha.io/mth-gateway/v1/docs#operation/CreateOrderFromTokenQuery) | Creates order from JWT data in query param  |
+| POST |  [/deals/execute](https://api.monetha.io/mth-gateway/v1/docs#operation/CreateOrderFromToken) | Creates order from JWT data  |
 
 #### Exchange
 
@@ -242,6 +241,7 @@ For more details see [Authorization](/monetha/platform/wiki/Authorization) secti
 | POST |  [/payments/fiat/charges/{charge_id}/capture](https://api.monetha.io/mth-gateway/v1/docs#operation/CaptureCharge) | Captures an authorized charge for fiat payment  |
 | POST |  [/payments/fiat/charges/{charge_id}/return](https://api.monetha.io/mth-gateway/v1/docs#operation/ReturnCharge) | Returns fiat payment by reverting an authorized but non-captured charge  |
 | GET |  [/payments/fiat/returns/{return_id}](https://api.monetha.io/mth-gateway/v1/docs#operation/GetChargeReturn) | Gets a charge return for fiat payment  |
+| POST |  [/bluesnap/webhook/{merchant_id}](https://api.monetha.io/mth-gateway/v1/docs#operation/ReceiveBlueSnapNotification) | Receives BlueSnap notifications for specific merchant  |
 
 #### TokenExchange
 
