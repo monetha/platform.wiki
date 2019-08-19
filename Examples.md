@@ -4,7 +4,7 @@
 ## Android Application
 * Monetha digital identity app in android store - [https://play.google.com/store/apps/details?id=com.monetha.app](https://play.google.com/store/apps/details?id=com.monetha.app)
 ## iOS Application
-* Monetha digital identity app in iOS store - 
+* Monetha digital identity app in iOS store - [https://apps.apple.com/app/id1351311808](https://apps.apple.com/app/id1351311808)
 ## Sandbox env
 * Merchant cabinet and login - [www.staging.monetha.io/user/login](https://www.staging.monetha.io/user/login)
 * Retail cashier login - [www.staging.monetha.io/retail/login](https://www.staging.monetha.io/retail/login)
