@@ -16,7 +16,7 @@ curl -X POST \
   -H 'Content-Type: application/json' \
   -d '{
   "deal_type": "goods",
-  "seller_id": "<YOUR_ID",
+  "seller_id": "<YOUR_ID>",
   "total": 1.12,
   "currency": "EUR",
   "title": "<TITLE>",
@@ -27,5 +27,27 @@ curl -X POST \
 ```
 
 ## Private deals
+
+Creating a private deal flow is similar to public deal creation. Only in the last step it is require to provide recipient phone number. 
+
+Rest API request:
+
+```
+curl -X POST \
+  https://api.monetha.io/mth/v1/deals \
+  -H 'Authorization: <TOKEN>' \
+  -H 'Content-Type: application/json' \
+  -d '{
+  "deal_type": "goods",
+  "buyer_id": "<BUYER_ID>",
+  "seller_id": "<YOUR_ID>",
+  "total": 1.12,
+  "currency": "EUR",
+  "title": "<TITLE>",
+  "description": "<DESCRIPTION>" ,
+  "condition": "used",
+  "is_defected": false
+}'
+```
 
 ## Enabling in-app direct payments
