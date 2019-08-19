@@ -16,7 +16,7 @@ The platform features secure and tamper-proof exchange of public and sensitive i
 The platform’s functionality is split among multiple layers, which can be used separately or in tandem to accommodate to your business needs.
 
 **Key features:**
-* Developer friendly: Start using the platform instantly with our set of SDKs for common programming languages.
+* Developer friendly: Start using the platform instantly with our set of [SDKs](/monetha/platform/wiki/SDK) for common programming languages.
 * Fast experimentation: Kick-start your blockchain MVP to implement custom solutions in as quickly as a few weeks.
 * Built-in scoring: Leverage our scoring and insights mechanism to gain even more value from your data.
 * Private and public setup: Use any public Ethereum-based blockchain, or a private ledger such as Quorum.
