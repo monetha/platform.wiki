@@ -32,4 +32,4 @@ To access orders login to [web app](https://www.monetha.io/user/orders)
 ## Exchange to Fiat. Conversion and Withdrawal
 For automatic crypto exchange to fiat, setup exchange settings in [web app](https://www.monetha.io/user/exchange)
 ## ERC20 exchange to ETH
-To exchange ERC20 tokens to ether setup token exchange [settings](https://www.monetha.io/user/token-exchange)
+To exchange ERC20 tokens to Ether - setup token exchange [settings](https://www.monetha.io/user/token-exchange)
