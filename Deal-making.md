@@ -6,8 +6,8 @@ If you have found a public deal on the web, you can press "I'm interested" – t
 You can find all public deals in the Monetha [deal listing](https://www.monetha.io/deals).
 
 To create a public deal, use:
-* the Monetha [mobile app](https://www.monetha.io/get) 
-* the [web app](https://www.monetha.io/user/deals)
+* Monetha [mobile app](https://www.monetha.io/get) 
+* [web app](https://www.monetha.io/user/deals)
 * Rest API:
 ```
 curl -X POST \
