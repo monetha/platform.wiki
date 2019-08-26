@@ -1,7 +1,7 @@
 ## Trust and Reputation Smart Contracts
 
 ## Payment Contracts
-* **GenericERC20.sol** - handles payments of erc20 tokens.
+* **GenericERC20.sol** - handles payments with erc20 tokens.
 * **MerchantDealsHistory.sol** - stores hashes of Deal conditions together with the parties' reputation for each deal. This contract enables to see the evolution of the trust rating of both parties.
 * **MerchantWallet.sol** - serves as a public Merchant profile with the merchant's profile info, payment settings, and latest reputation value. Also accepts payments for orders.
 * **MonethaGateway.sol** - forwards funds from the order payment to the merchant's wallet and collects the Monetha fee.
