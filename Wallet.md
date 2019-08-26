@@ -1,8 +1,8 @@
 ## Create
 Create a Monetha Ethereum wallet using:
-* the [web app](https://www.monetha.io/user/login) 
-* the [mobile app](https://www.monetha.io/get) 
-* the Rest API:
+* Monetha [mobile app](https://www.monetha.io/get) 
+* [web app](https://www.monetha.io/user/login) 
+* Rest API:
 ```
 curl -X POST \
   https://api.monetha.io/mth/v1/users/wallet \
@@ -16,9 +16,9 @@ We create a wallet automatically for users during the sign-up process.
 ## BackUp
 
 After wallet creation the user can back it up using:
-* the [web app](https://www.monetha.io/user/wallet)
-* the [mobile app](https://www.monetha.io/get)
-* the Rest API:
+* Monetha [mobile app](https://www.monetha.io/get)
+* [web app](https://www.monetha.io/user/wallet)
+* Rest API:
 ```
 curl -X POST \
   https://api.monetha.io/mth/v1/users/wallet/backup \
@@ -26,4 +26,3 @@ curl -X POST \
   -H 'Content-Type: application/json' \
   -H 'mth-passphrase: <base64encodePASSWORD>'
 ```
-
