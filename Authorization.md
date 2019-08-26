@@ -1,7 +1,7 @@
 # Authorize from API
 ## SignUp
 
-SignUp is required for all new users. If the user is already registered, the SignIn method should be called.
+SignUp is required for all new users. If the user is already registered, the SignIn method should be called instead.
 
 To receive an SMS code to a mobile device for signing up or signing in, call the `/users/verify` request:
 ```
@@ -17,7 +17,7 @@ curl -X POST \
 	"device_os": "android"
 }'
 ```
-Response:
+The response:
 ```json
 {
     "is_registered": false,
