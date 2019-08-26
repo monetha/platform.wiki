@@ -1,7 +1,7 @@
 TBD
 
 ## Web Application
-* Merchant cabinet and login - [www.monetha.io/user/login](https://www.monetha.io/user/login)
+* Merchant login - [www.monetha.io/user/login](https://www.monetha.io/user/login)
 * Retail cashier login - [www.monetha.io/retail/login](https://www.monetha.io/retail/login)
 * Digital identity scanner - [scanner.monetha.io](https://scanner.monetha.io)
 
