@@ -1,5 +1,3 @@
-## Trust and Reputation Smart Contracts
-
 ## Payment Contracts
 * **GenericERC20.sol** - handles payments with erc20 tokens.
 * **MerchantDealsHistory.sol** - stores hashes of Deal conditions together with the parties' reputation for each deal. This contract enables to see the evolution of the trust rating of both parties.
