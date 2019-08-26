@@ -37,5 +37,5 @@ Each payment made with Ethereum on Monetha's payment gateway, ICO Analyzer, or t
 For more information, visit [our blog](https://blog.monetha.io/loyalty/).
 
 ## Token Holder Program
-The program lets MTH token holders stake their tokens on the first day of the month to receive up to 1/3 of Monetha's earnings proportionally to the amount staked. The reward is distributed in the form of Monetha vouchers.
+The program lets MTH token holders stake their tokens on the first day of the month to receive up to 1/3 of Monetha's earnings proportionally to the amount staked. The rewards are distributed in the form of Monetha vouchers.
 For more information, visit [our blog](https://blog.monetha.io/token-holder-program/).
