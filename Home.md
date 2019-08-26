@@ -6,6 +6,7 @@ The Wiki is structured as follows:
 * [Introduction. What Does It Do?](/monetha/platform/wiki/Introduction)
 * [Design and Technology](/monetha/platform/wiki/Design-and-Technology)
   - [Rest API](/monetha/platform/wiki/Rest-API)
+  - [SDKs](/monetha/platform/wiki/SDK)
   - [Smart Contracts](/monetha/platform/wiki/Smart-contracts)
   - [Plugins and Integrations](/monetha/platform/wiki/Plugins-and-Integrations)
 * [Main Features](/monetha/platform/wiki/Main-Features)
