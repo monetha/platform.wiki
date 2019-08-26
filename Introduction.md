@@ -1,8 +1,8 @@
 Monetha is a modular platform for blockchain development. It enables secure and tamper-proof exchange of public and sensitive information, with a full audit trail, ability to instantly verify data, built-in incentivization and scoring mechanisms. 
 
-The Monethe Platform is perfectly suited for creating digital identity solutions, managign siloed data points, and streamlining data exchange within value chains.
+The platform is perfectly suited for creating digital identity solutions, managign siloed data points, and streamlining data exchange within value chains.
 
-Developers can quickly pick up the platform and start building functional blockchain applications with our accessible SDKs for common programming languages. 
+Developers can quickly pick it up and start building functional blockchain applications with our accessible SDKs for common programming languages. 
 
 Below are a few of its implementation we have developed. 
 
@@ -12,14 +12,6 @@ A secure and private way to control the digital identity of entities or assets.
 **FOR INDIVIDUALS:** a single entity for all their activities: accessible and private, one that they own and control.
 
 **FOR ORGANIZATIONS:** a decentralized system that is transparent, interoperable and secure. One that makes it easy to exchange and verify information, is difficult to breach, while being up to par with the strictest compliance standarts.
-
-**Key features:**
-* Developer friendly: Start using the platform instantly with our set of [SDKs](/monetha/platform/wiki/SDK) for common programming languages.
-* Fast experimentation: Kick-start your blockchain MVP to implement custom solutions in as quickly as a few weeks.
-* Built-in scoring: Leverage our scoring and insights mechanism to gain even more value from your data.
-* Private and public setup: Use any public Ethereum-based blockchain, or a private ledger such as Quorum.
-* Flexible storage: Store any type of data on the ledger, decentralized storage solutions, or your own type of storage.
-* Sensitive data exchange: Securely store and exchange public or encrypted sensitive information.
 
 ## Commerce suite
 
