@@ -12,7 +12,7 @@ TBD
 
 ## Proof-of-concept projects
 * ICO Analyzer - [icoanalyzer.monetha.io/](https://icoanalyzer.monetha.io/)
-* UNICEF school connectivity challenge - [icoanalyzer.monetha.io](https://unicef-challenge.monetha.io/)
+* UNICEF school connectivity challenge - [unicef-challenge.monetha.io](https://unicef-challenge.monetha.io/)
 
 ## Sandbox environment
 * Merchant cabinet and login - [www.staging.monetha.io/user/login](https://www.staging.monetha.io/user/login)
