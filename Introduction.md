@@ -1,3 +1,5 @@
+Monetha is a modular platform for blockchain development. It enables secure and tamper-proof exchange of public and sensitive information, with a full audit trail, ability to instantly verify data, built-in incentivization and scoring mechanisms. Developers can quickly pick up the platform and start building functional blockchain applications with our accessible SDKs for common programming languages. 
+
 ## Reputation Identity
 Reputational identity for consumers and businesses. A secure and private way to control your digital identity.
 
