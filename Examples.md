@@ -1,4 +1,4 @@
-This page displays the products and solutions built with the Monetha Platform. It includes both production-ready and Proof-of-concept projects.
+This page displays the products and solutions built with the Monetha Platform. It includes both production-ready and Proof-of-Concept projects.
 
 ## Web Application
 * Merchant login - [www.monetha.io/user/login](https://www.monetha.io/user/login)
@@ -10,7 +10,7 @@ This page displays the products and solutions built with the Monetha Platform. I
 ## iOS Application
 * Monetha digital identity and crypto wallet app on the iOS App Store - [https://apps.apple.com/app/id1351311808](https://apps.apple.com/app/id1351311808)
 
-## Proof-of-concept projects
+## Proof-of-Concept projects
 * ICO Analyzer - [icoanalyzer.monetha.io/](https://icoanalyzer.monetha.io/)
 * UNICEF school connectivity challenge - [unicef-challenge.monetha.io](https://unicef-challenge.monetha.io/)
 
