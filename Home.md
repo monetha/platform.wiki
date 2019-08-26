@@ -1,4 +1,4 @@
-TBD
+This Wiki was created to provide the main information necessary to quickly get acquainted with the Monetha Platform: its purpose, features, technical underpinnings, and implementation examples.  
 
 [Home](/monetha/platform/wiki)
 
