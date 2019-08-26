@@ -8,8 +8,8 @@ For more details see the [Authorization](/monetha/platform/wiki/Authorization) s
 ## Mobile API
 [Mobile API (v1.0.0)](https://api.monetha.io/mth/v1/docs) covers digital identity, cryptocurrency wallet and peer-to-peer deal making with a built-in payment solution.
 
-- https://api.monetha.io/mth/v1
-- https://api.staging.monetha.io/mth/v1
+- https://api.monetha.io/mth/v1/docs
+- https://api.staging.monetha.io/mth/v1/docs
 
 ### Deals
 
@@ -120,8 +120,8 @@ For more details see the [Authorization](/monetha/platform/wiki/Authorization) s
 
 ## Payments API
 
-- https://api.monetha.io/mth-gateway/v1
-- https://api.staging.monetha.io/mth-gateway/v1
+- https://api.monetha.io/mth-gateway/v1/docs
+- https://api.staging.monetha.io/mth-gateway/v1/docs
 
 [MTH Gateway API (v1.0.0)](https://api.monetha.io/mth-gateway/v1/docs) is for creating and managing eCommerce orders, processing payments, exchange crypto to fiat.
 
