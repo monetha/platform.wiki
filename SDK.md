@@ -1,11 +1,10 @@
 ## Decentralized Reputation Framework 
 
-At the moment there are 2 SDKs for managing verifiable data of digital identities on distributed ledger. JavaScript npm package and Go.
+Currently there are 2 SDKs for managing the verifiable data of digital identities on the distributed ledger: the JavaScript npm package and Go SDK.
 
-More information about JavaScript npm package can be found in [js-verifiable-data](https://github.com/monetha/js-verifiable-data) repository.
+More information about the JavaScript npm package can be found in the [js-verifiable-data](https://github.com/monetha/js-verifiable-data) repository.
 
-
-More information about Go SDK can be found in [go-verifiable-data](https://github.com/monetha/go-verifiable-data) repository.
+More information about Go SDK can be found in the [go-verifiable-data](https://github.com/monetha/go-verifiable-data) repository.
 
 
 
