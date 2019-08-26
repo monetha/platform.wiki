@@ -1,6 +1,6 @@
 [Home](/monetha/platform/wiki)
 
-[Introduction. What does it do?](/monetha/platform/wiki/Introduction)
+[Introduction. What Does It Do?](/monetha/platform/wiki/Introduction)
 
 [Design and Technology](/monetha/platform/wiki/Design-and-Technology)
 * [Rest API](/monetha/platform/wiki/Rest-API)
