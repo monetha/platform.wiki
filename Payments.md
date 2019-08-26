@@ -33,3 +33,7 @@ For automatic crypto exchange to fiat, set up exchange settings on the [web app]
 To exchange ERC20 tokens to Ether, set up token exchange [settings](https://www.monetha.io/user/token-exchange).
 
 ## Loyalty program
+TBD
+
+## Token Holder program
+https://blog.monetha.io/token-holder-program/
