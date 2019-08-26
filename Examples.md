@@ -1,4 +1,4 @@
-TBD
+This page displays the products and solutions built with the Monetha Platform. It includes both production-ready and Proof-of-concept projects.
 
 ## Web Application
 * Merchant login - [www.monetha.io/user/login](https://www.monetha.io/user/login)
