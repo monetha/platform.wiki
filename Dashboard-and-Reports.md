@@ -1,6 +1,6 @@
 ## Dashboard
 
-Monetha [dashboard](https://www.monetha.io/user/reports/dashboards) contains 13 predefined reports:
+The Monetha [dashboard](https://www.monetha.io/user/reports/dashboards) contains 13 predefined reports:
 
 * Total sale amount
 * Total sale count
@@ -24,4 +24,4 @@ Monetha [dashboard](https://www.monetha.io/user/reports/dashboards) contains 13 
 
 ## Report Builder
 
-Build custom report in Monetha [report builder](https://www.monetha.io/user/reports/builder).
+Build custom reports using Monetha's [report builder](https://www.monetha.io/user/reports/builder).
