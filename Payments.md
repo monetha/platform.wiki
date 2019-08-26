@@ -1,7 +1,7 @@
 Before enabling payments the user must be registered. See the [Authorization](/monetha/platform/wiki/Authorization) section for more information.
 ## Enable
 ### Crypto
-The easiest way to enable e-commerce payments is using our [web app](https://www.monetha.io/user/payments). You will need to fill in a form and wait for confirmation. 
+The easiest way to enable cryptocurrency payments is using our [web app](https://www.monetha.io/user/payments). You will need to fill in a form and wait for confirmation. 
 
 The second way is to use the Monetha [Rest API](/monetha/platform/wiki/Rest-API)
 
