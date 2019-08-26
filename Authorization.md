@@ -1,9 +1,9 @@
 # Authorize from API
 ## SignUp
 
-SignUp is required for new user. If user is already registered, SignIn method should be called.
+SignUp is required for all new users. If the user is already registered, the SignIn method should be called.
 
-To receive sms code to your phone aka as password, call `/users/verify` request:
+To receive an SMS code to a mobile device for signing up or signing in, call the `/users/verify` request:
 ```
 curl -X POST \
   https://api.monetha.io/mth/v1/users/verify \
@@ -59,11 +59,11 @@ Response:
     }
 }
 ```
-User is registered, `auth_token` now can be used in [Monetha Rest API](/monetha/platform/wiki/Rest-API)
+When the user is registered, the `auth_token` can be used in [Monetha Rest API](/monetha/platform/wiki/Rest-API)
 
 ## SignIn
 
-In case you are returning user call `users/signin` request
+If you are a returning user, call the `users/signin` request
 ```
 curl -X POST \
   https://api.monetha.io/mth/v1/users/signin \
