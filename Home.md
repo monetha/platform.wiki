@@ -11,7 +11,7 @@ The wiki is structured as follows:
   - [Plugins and Integrations](/monetha/platform/wiki/Plugins-and-Integrations)
 * [Main Features](/monetha/platform/wiki/Main-Features)
   - [Authorization](/monetha/platform/wiki/Authorization)
-  - [Shareable Reputation Identity](/monetha/platform/wiki/Shareable-Reputation-Identity)
+  - [Shareable Reputational Identity](/monetha/platform/wiki/Shareable-Reputation-Identity)
   - [Wallet](/monetha/platform/wiki/Wallet)
   - [Deal Making](/monetha/platform/wiki/Deal-making)
   - [Payments](/monetha/platform/wiki/Payments)
