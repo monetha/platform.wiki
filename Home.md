@@ -1,6 +1,6 @@
-This Wiki was created to provide the main information necessary to quickly get acquainted with the Monetha Platform: its purpose, features, technical underpinnings, and implementation examples.  
+This wiki was created to provide the main information necessary to quickly get acquainted with the Monetha Platform: its purpose, features, technical underpinnings, and implementation examples.  
 
-The Wiki is structured as follows:
+The wiki is structured as follows:
 
 * [Home](/monetha/platform/wiki)
 * [Introduction. What Does It Do?](/monetha/platform/wiki/Introduction)
