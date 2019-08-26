@@ -33,7 +33,7 @@ For automatic crypto exchange to fiat, set up exchange settings on the [web app]
 To exchange ERC20 tokens to Ether, set up token exchange [settings](https://www.monetha.io/user/token-exchange).
 
 ## Loyalty Program
-Each payment made with Ethereum on Monetha's payment gateway, ICO Analyzer, or via the Monetha mobile app grants the buyer 0.2% of the payment amount in Monetha vouchers from our loyalty pool. 
+Each payment made with Ethereum on Monetha's payment gateway, ICO Analyzer, or the mobile app grants the buyer 0.2% of the payment amount in Monetha vouchers from our loyalty pool. 
 For more information, visit [our blog] (https://blog.monetha.io/loyalty/).
 
 ## Token Holder Program
