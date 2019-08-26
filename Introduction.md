@@ -15,7 +15,7 @@ A secure and private way to control the digital identity of entities or assets.
 
 ## Commerce suite
 
-See demonstration store - [www.shop-sandbox.monetha.io](https://shop-sandbox.monetha.io/)
+See the demonstration store - [www.shop-sandbox.monetha.io](https://shop-sandbox.monetha.io/)
 
 **Key features:**
 * Fiat and crypto payments: The old and the new, together — Monetha's payment gateway offers you the best of both worlds. Integrate our cryptocurrency plugin and enjoy payments that are cheap, fast, and have no chargebacks. And if that's not enough, enable fiat transactions to turn Monetha into your complete payment solution. 
