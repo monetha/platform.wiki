@@ -1,21 +1,17 @@
-Monetha is a modular platform for blockchain development. It enables secure and tamper-proof exchange of public and sensitive information, with a full audit trail, ability to instantly verify data, built-in incentivization and scoring mechanisms. Developers can quickly pick up the platform and start building functional blockchain applications with our accessible SDKs for common programming languages. 
+Monetha is a modular platform for blockchain development. It enables secure and tamper-proof exchange of public and sensitive information, with a full audit trail, ability to instantly verify data, built-in incentivization and scoring mechanisms. 
+
+The Monethe Platform is perfectly suited for creating digital identity solutions, managign siloed data points, and streamlining data exchange within value chains.
+
+Developers can quickly pick up the platform and start building functional blockchain applications with our accessible SDKs for common programming languages. 
+
+Below are a few of its implementation we have built. 
 
 ## Reputation Identity
-Reputational identity for consumers and businesses. A secure and private way to control your digital identity.
+A secure and private way to control the digital identity of entities or assets. 
 
 **FOR INDIVIDUALS:** a single entity for all their activities: accessible and private, one that they own and control.
 
 **FOR ORGANIZATIONS:** a decentralized system that is transparent, interoperable and secure. One that makes it easy to exchange and verify information, is difficult to breach, while being up to par with the strictest compliance standarts.
-
-## Platform (Verifiable data)
-
-A powerfull, blockchain agnostic and ready-to-use technology for managing digital identity and siloed data points, and streamlining data exchange within value chains.
-
-The Platform is a modular blockchain-based technology. It enables any person, organization, or service to interact directly with any other person, organization, or service, with trust and privacy.
-
-The platform features secure and tamper-proof exchange of public and sensitive information, with a full audit trail, ability to instantly verify data, built-in incentivization and scoring mechanisms.
-
-The platform’s functionality is split among multiple layers, which can be used separately or in tandem to accommodate to your business needs.
 
 **Key features:**
 * Developer friendly: Start using the platform instantly with our set of [SDKs](/monetha/platform/wiki/SDK) for common programming languages.
