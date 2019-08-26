@@ -59,7 +59,7 @@ The response:
     }
 }
 ```
-When the user is registered, the `auth_token` can be used in [Monetha Rest API](/monetha/platform/wiki/Rest-API)
+When the user is registered, the `auth_token` can be used in [Monetha Rest API](/monetha/platform/wiki/Rest-API).
 
 ## SignIn
 
