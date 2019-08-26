@@ -15,7 +15,7 @@ TBD
 * UNICEF school connectivity challenge - [unicef-challenge.monetha.io](https://unicef-challenge.monetha.io/)
 
 ## Sandbox environment
-* Merchant cabinet and login - [www.staging.monetha.io/user/login](https://www.staging.monetha.io/user/login)
+* Merchant login - [www.staging.monetha.io/user/login](https://www.staging.monetha.io/user/login)
 * Retail cashier login - [www.staging.monetha.io/retail/login](https://www.staging.monetha.io/retail/login)
 * Mobile Rest API - [https://api.staging.monetha.io/mth](https://api.staging.monetha.io/mth/v1/docs)
 * Gateway Rest API - [https://api.staging.monetha.io/mth-gateway](https://api.staging.monetha.io/mth-gateway/v1/docs)
