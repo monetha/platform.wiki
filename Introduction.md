@@ -6,7 +6,7 @@ Developers can quickly pick it up and start building functional blockchain appli
 
 Below are a few of the solutions we have developed using the Monetha Platform. 
 
-## Reputation Identity
+## Reputational Identity
 A secure and private way to control the digital identity of entities or assets. 
 
 **FOR INDIVIDUALS:** a single entity for all their activities: accessible and private, one that they own and control.
