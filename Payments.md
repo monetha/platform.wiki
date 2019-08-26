@@ -3,7 +3,7 @@ Before enabling payments the user must be registered. See the [Authorization](/m
 ### Crypto
 The easiest way to enable cryptocurrency payments is using our [web app](https://www.monetha.io/user/payments). You will need to fill in a form and wait for confirmation. 
 
-The second way is to use the Monetha [Rest API](/monetha/platform/wiki/Rest-API)
+The second way is to use the Monetha [Rest API](/monetha/platform/wiki/Rest-API).
 
 The request:
 ```
@@ -26,10 +26,10 @@ curl -X POST \
 After enabling crypto payments, the user can enable fiat payments in [Payment Settings] (https://www.monetha.io/user/payments) section of the merchant's back office.
 
 ## Order Management
-To access orders, log in to the [web app](https://www.monetha.io/user/orders)
+To access orders, log in to the [web app](https://www.monetha.io/user/orders).
 ## Exchange to Fiat. Conversion and Withdrawal
 For automatic crypto exchange to fiat, set up exchange settings on the [web app](https://www.monetha.io/user/exchange)
 ## ERC20 to ETH exchange
-To exchange ERC20 tokens to Ether, set up token exchange [settings](https://www.monetha.io/user/token-exchange)
+To exchange ERC20 tokens to Ether, set up token exchange [settings](https://www.monetha.io/user/token-exchange).
 
 ## Loyalty program
