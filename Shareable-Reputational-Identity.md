@@ -7,4 +7,6 @@ This not only improves the way people, businesses, and governments interact toda
 To create a digital identity, download the Monetha app from [Play Store](https://play.google.com/store/apps/details?id=com.monetha.app) (for Android) or [the App Store](https://apps.apple.com/app/id1351311808) (for iOS).
 
 ## Reputation widgets
-Integrating Monetha into your online business couldn't be simpler. Add a Monetha Reputation Widget to your website to show off your good work. Let your clients see your reputation rating without leaving your shop by embedding Monetha's reputation widget on your store. To generate a reputation widget, log into the [web app](https://www.monetha.io/user/reputation-widgets).
+Integrating Monetha into your online business couldn't be simpler. Add a Monetha Reputation Widget to your website to show off your good work. Let your clients see your reputation rating without leaving your shop by embedding Monetha's reputation widget on your store. 
+
+To generate a reputation widget, log into the [web app](https://www.monetha.io/user/reputation-widgets).
