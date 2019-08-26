@@ -24,7 +24,7 @@ Response:
     "verification_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE1NjUzMjkwMTgsImlhdCI6MTU2NTMyODQxOCwiaWQiOjE4NjM2NTUsImNvdW50cnlfY29kZSI6IjAwMDEiLCJjb3VudHJ5X2NvZGVfaXNvIjoiTFQiLCJkZXZpY2VfaWQiOiJhIiwiZGV2aWNlX29zIjoiYW5kcm9pZCIsInBob25lX251bWJlciI6IjYzNDQ1NDczNjI4MDk1In0.Xf9DonU7vKqXiz7W08wfU7wBxnCVC7tHWoYlZLgWSts"
 }
 ```
-Now provide received `verification_token` into `users/signup` request.
+Now provide the received `verification_token` for the `users/signup` request.
 
 ```
 curl -X POST \
@@ -37,7 +37,7 @@ curl -X POST \
 }'
 ```
 
-Response:
+The response:
 ```json
 {
     "auth_token": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE1NjgwMDcwNTgsImlhdCI6MTU2NTMyODY1OCwibmJmIjoxNTY1MzI4NjU4LCJpZCI6MTExNzQ1NSwiZGV2X2lkIjoiYSJ9.v_OYeH4Uh6cGOAJFsk2w1BMi7PtMChVu15AtCk58SQA",
@@ -75,7 +75,7 @@ curl -X POST \
 }'
 ```
 
-# Authorize from APP
-* Login from web app: [www.monetha.io/user/login](https://www.monetha.io/user/login)
-* Login from android app: [android store](https://play.google.com/store/apps/details?id=com.monetha.app)
-* Login from iOS app: [iOS store](https://apps.apple.com/app/id1351311808)
+# Authorize from the app
+* Login from the web app: [www.monetha.io/user/login](https://www.monetha.io/user/login)
+* Login from the Android app: [Play Store](https://play.google.com/store/apps/details?id=com.monetha.app)
+* Login from the iOS app: [the App Store](https://apps.apple.com/app/id1351311808)
