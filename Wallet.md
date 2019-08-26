@@ -1,8 +1,8 @@
 ## Create
 Create a Monetha Ethereum wallet using:
-* the [web app](https://www.monetha.io/user/login) or 
+* the [web app](https://www.monetha.io/user/login) 
 * the [mobile app](https://www.monetha.io/get). 
-*the Rest API:
+* the Rest API:
 ```
 curl -X POST \
   https://api.monetha.io/mth/v1/users/wallet \
