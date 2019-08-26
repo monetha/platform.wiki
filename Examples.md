@@ -6,9 +6,9 @@ TBD
 * Digital identity scanner - [scanner.monetha.io](https://scanner.monetha.io)
 
 ## Android Application
-* Monetha digital identity app on Android's Play Store - [https://play.google.com/store/apps/details?id=com.monetha.app](https://play.google.com/store/apps/details?id=com.monetha.app)
+* Monetha digital identity and crypto wallet app on Android's Play Store - [https://play.google.com/store/apps/details?id=com.monetha.app](https://play.google.com/store/apps/details?id=com.monetha.app)
 ## iOS Application
-* Monetha digital identity app on the iOS App Store - [https://apps.apple.com/app/id1351311808](https://apps.apple.com/app/id1351311808)
+* Monetha digital identity and crypto wallet app on the iOS App Store - [https://apps.apple.com/app/id1351311808](https://apps.apple.com/app/id1351311808)
 ## Sandbox environment
 * Merchant cabinet and login - [www.staging.monetha.io/user/login](https://www.staging.monetha.io/user/login)
 * Retail cashier login - [www.staging.monetha.io/retail/login](https://www.staging.monetha.io/retail/login)
