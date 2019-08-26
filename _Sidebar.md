@@ -10,7 +10,7 @@
 
 [Main Features](/monetha/platform/wiki/Main-Features)
 * [Authorization](/monetha/platform/wiki/Authorization)
-* [Shareable Reputation Identity](/monetha/platform/wiki/Shareable-Reputation-Identity)
+* [Shareable Reputation Identity](/monetha/platform/wiki/Shareable-Reputational-Identity)
 * [Wallet](/monetha/platform/wiki/Wallet)
 * [Deal making](/monetha/platform/wiki/Deal-making)
 * [Payments](/monetha/platform/wiki/Payments)
