@@ -1,6 +1,6 @@
-## Payment php SDK
+## Payment PHP SDK
 
-Use [Monetha's payment gateway php SDK](https://github.com/monetha/payment-plugin-php-sdk) to start building payments integration plugins for any php based e-store or web page.
+Use [Monetha's payment gateway PHP SDK](https://github.com/monetha/payment-plugin-php-sdk) to start build a plugin for the payment gateway in any PHP based e-commerce store or web page.
 
 ## Payment Integrations
 * [**PrestaShop 1.6**](https://github.com/monetha/prestashop-1.6) Monetha payment gateway integration with Prestashop 1.5 - 1.6. Detailed install and configuration guide is available at [Monetha help](https://help.monetha.io/hc/en-us/articles/360002550272-PrestaShop-1-6-integration) page.
