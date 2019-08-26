@@ -28,7 +28,7 @@ After enabling crypto payments, the user can enable fiat payments in [Payment Se
 ## Order Management
 To access orders, log in to the [web app](https://www.monetha.io/user/orders).
 ## Exchange to Fiat. Conversion and Withdrawal
-For automatic crypto exchange to fiat, set up exchange settings on the [web app](https://www.monetha.io/user/exchange)
+For automatic crypto exchange to fiat, set up exchange settings on the [web app].(https://www.monetha.io/user/exchange)
 ## ERC20 to ETH exchange
 To exchange ERC20 tokens to Ether, set up token exchange [settings](https://www.monetha.io/user/token-exchange).
 
