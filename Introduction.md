@@ -4,7 +4,7 @@ The Monethe Platform is perfectly suited for creating digital identity solutions
 
 Developers can quickly pick up the platform and start building functional blockchain applications with our accessible SDKs for common programming languages. 
 
-Below are a few of its implementation we have built. 
+Below are a few of its implementation we have developed. 
 
 ## Reputation Identity
 A secure and private way to control the digital identity of entities or assets. 
