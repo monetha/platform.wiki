@@ -1,4 +1,4 @@
-TBD
+This page lists the main functionality of the platform. 
 
 * [Authorization](/monetha/platform/wiki/Authorization)
 * [Shareable Reputational Identity](/monetha/platform/wiki/Shareable-Reputational-Identity)
