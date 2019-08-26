@@ -4,7 +4,7 @@
 
 [Design and Technology](/monetha/platform/wiki/Design-and-Technology)
 * [Rest API](/monetha/platform/wiki/Rest-API)
-* [SDK](/monetha/platform/wiki/SDK)
+* [SDKs](/monetha/platform/wiki/SDK)
 * [Smart contracts](/monetha/platform/wiki/Smart-contracts)
 * [Plugins and Integrations](/monetha/platform/wiki/Plugins-and-Integrations)
 
