@@ -1,6 +1,6 @@
 Monetha is a modular platform for blockchain development. It enables secure and tamper-proof exchange of public and sensitive information, with a full audit trail, ability to instantly verify data, built-in incentivization and scoring mechanisms. 
 
-The platform is perfectly suited for creating digital identity solutions, managign siloed data points, and streamlining data exchange within value chains.
+The platform is perfectly suited for creating digital identity solutions, managing siloed data points, and streamlining data exchange within value chains.
 
 Developers can quickly pick it up and start building functional blockchain applications with our accessible SDKs for common programming languages. 
 
