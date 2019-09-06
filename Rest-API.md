@@ -124,16 +124,16 @@ For more details see the [Authorization](/monetha/platform/wiki/Authorization) s
 
 ## Payments API
 
+- https://api.monetha.io/mth-gateway/v1
+- https://api.staging.monetha.io/mth-gateway/v1
+
+[MTH Gateway API (v1.0.0)](https://api.monetha.io/mth-gateway/v1/docs) is for creating and managing eCommerce orders, processing payments, exchange crypto to fiat.
+
 ### Status
 
 | Method | Endpoint | Description |
 |------- | -------- | ----------- |
 | GET |  [/status](https://api.monetha.io/mth-gateway/v1/docs#operation/GetStatuses) | Payments API Status |
-
-- https://api.monetha.io/mth-gateway/v1
-- https://api.staging.monetha.io/mth-gateway/v1
-
-[MTH Gateway API (v1.0.0)](https://api.monetha.io/mth-gateway/v1/docs) is for creating and managing eCommerce orders, processing payments, exchange crypto to fiat.
 
 ### Merchants
 
