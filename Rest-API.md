@@ -3,13 +3,17 @@ For accessing the API, a valid JWT token must be passed in all queries in the 'A
 
 For more details see the [Authorization](/monetha/platform/wiki/Authorization) section.
 
-    # @TODO: status api 
-
 ## Mobile API
 [Mobile API (v1.0.0)](https://api.monetha.io/mth/v1/docs) covers digital identity, cryptocurrency wallet and peer-to-peer deal making with a built-in payment solution.
 
 - https://api.monetha.io/mth/v1
 - https://api.staging.monetha.io/mth/v1
+
+### Status
+
+| Method | Endpoint | Description |
+|------- | -------- | ----------- |
+| GET |  [/status](https://api.monetha.io/mth/v1/docs#operation/GetStatuses) | Mobile API Status |
 
 ### Deals
 
@@ -119,6 +123,12 @@ For more details see the [Authorization](/monetha/platform/wiki/Authorization) s
 | DELETE |  [/users/wallet](https://api.monetha.io/mth/v1/docs#tag/Users%2Fpaths%2F~1users~1wallet%2Fdelete) | Delete wallet |
 
 ## Payments API
+
+### Status
+
+| Method | Endpoint | Description |
+|------- | -------- | ----------- |
+| GET |  [/status](https://api.monetha.io/mth-gateway/v1/docs#operation/GetStatuses) | Payments API Status |
 
 - https://api.monetha.io/mth-gateway/v1
 - https://api.staging.monetha.io/mth-gateway/v1
