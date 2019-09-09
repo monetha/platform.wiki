@@ -1,7 +1,7 @@
 The Monetha API allows developers to integrate our digital identity, wallet and payment gateway features into their products. 
 For accessing the API, a valid JWT token must be passed in all queries in the 'Authorization' header. 
 
-For more details see the [Authorization](/monetha/platform/wiki/Authorization) section.
+To get JWT token - please see [Authorization](/monetha/platform/wiki/Authorization) section.
 
 ## Mobile API
 [Mobile API (v1.0.0)](https://api.monetha.io/mth/v1/docs) covers digital identity, cryptocurrency wallet and peer-to-peer deal making with a built-in payment solution.
