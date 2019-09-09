@@ -1,3 +1,4 @@
+<!-- --- title: Intro -->
 
 The wiki is structured as follows:
 
