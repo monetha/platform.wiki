@@ -62,8 +62,3 @@ The call will produce a response:
 where `auth_token` is your JWT auth token.
 
 Now this auth token can be used in [Monetha Rest API](/monetha/platform/wiki/Rest-API).
-
-# Authorize from the app
-* Login from the web app: [www.monetha.io/user/login](https://www.monetha.io/user/login)
-* Login from the Android app: [Play Store](https://play.google.com/store/apps/details?id=com.monetha.app)
-* Login from the iOS app: [the App Store](https://apps.apple.com/app/id1351311808)
