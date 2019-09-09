@@ -1,9 +1,7 @@
-# Authorize from API
-## SignUp
+# Getting JWT auth token to call REST API methods
 
-SignUp is required for all new users. If the user is already registered, the SignIn method should be called instead.
+In order to get JWT auth token, you must authenticate using mobile phone through SMS, where phone country code + phone number is used as user identifier. Authentication procedure must be initiated by calling `POST /users/verify` method as in this example:
 
-To receive an SMS code to a mobile device for signing up or signing in, call the `/users/verify` request:
 ```
 curl -X POST \
   https://api.monetha.io/mth/v1/users/verify \
@@ -13,19 +11,30 @@ curl -X POST \
 	"country_code_iso": "LT", 
 	"country_code": "370",  
 	"phone_number": "68086090",  
-	"device_id": "DEVICE_ID",
-	"device_os": "android"
+	"device_id": "a67c5d31-6f3d-4403-b8fa-c8f8a5a543d7",
 }'
 ```
-The response:
+where:
+- `country_code_iso` is your language ISO code
+- `country_code` - phone code for your country
+- `phone_number` - phone number without country code
+- `device_id` - a unique ID of the device the request is being made from (can be any generated GUID)
+
+After calling this method you will receive an SMS to your phone number (in example it's +37068086090) with a 6 digit verification code. Also, this call will produce such a response:
 ```json
 {
     "is_registered": false,
     "verification_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE1NjUzMjkwMTgsImlhdCI6MTU2NTMyODQxOCwiaWQiOjE4NjM2NTUsImNvdW50cnlfY29kZSI6IjAwMDEiLCJjb3VudHJ5X2NvZGVfaXNvIjoiTFQiLCJkZXZpY2VfaWQiOiJhIiwiZGV2aWNlX29zIjoiYW5kcm9pZCIsInBob25lX251bWJlciI6IjYzNDQ1NDczNjI4MDk1In0.Xf9DonU7vKqXiz7W08wfU7wBxnCVC7tHWoYlZLgWSts"
 }
 ```
-Now provide the received `verification_token` for the `users/signup` request.
 
+where property `is_registered` indicates, whether you have to register (sign up) or just sign in in order to get auth token. 
+
+Sign up and sign in methods have exactly the same payload, only the url differs:
+- When `is_registered` is `false` - call `POST /users/signup`
+- When `is_registered` is `true` - call `POST /users/signin`
+
+Here is an example request:
 ```
 curl -X POST \
   https://api.monetha.io/mth/v1/users/signup \
@@ -33,47 +42,26 @@ curl -X POST \
   -H 'Content-Type: application/json' \
   -d '{
   "verification_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE1NjUzMjkwMTgsImlhdCI6MTU2NTMyODQxOCwiaWQiOjE4NjM2NTUsImNvdW50cnlfY29kZSI6IjAwMDEiLCJjb3VudHJ5X2NvZGVfaXNvIjoiTFQiLCJkZXZpY2VfaWQiOiJhIiwiZGV2aWNlX29zIjoiYW5kcm9pZCIsInBob25lX251bWJlciI6IjYzNDQ1NDczNjI4MDk1In0.Xf9DonU7vKqXiz7W08wfU7wBxnCVC7tHWoYlZLgWSts",
-  "verification_code": "RECEIVED_SMS_CODE"
+  "verification_code": "123456"
 }'
 ```
+where:
+- `verification_token` is the token you received from `POST /users/verify` call
+- `verification_code` is the 6 digit code you have received in SMS
 
-The response:
+The call will produce a response:
 ```json
 {
     "auth_token": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE1NjgwMDcwNTgsImlhdCI6MTU2NTMyODY1OCwibmJmIjoxNTY1MzI4NjU4LCJpZCI6MTExNzQ1NSwiZGV2X2lkIjoiYSJ9.v_OYeH4Uh6cGOAJFsk2w1BMi7PtMChVu15AtCk58SQA",
     "user": {
-        "country_code_iso": "LT",
-        "first_name": "",
-        "action_pts": 0,
-        "client_id": null,
-        "country_code": "370",
-        "device_id": null,
-        "is_email_verified": false,
-        "is_kyced": false,
-        "merchant_id": null,
-        "phone_number": "68086090",
-        "rating_pts": 0,
-        "signed_deals_count": 0,
-        "user_id": "1889d6d5-dcfc-4ffd-ad04-99030dc13f25",
-        "tokens": 0
+        // ... - field omitted for brevity
     }
 }
 ```
-When the user is registered, the `auth_token` can be used in [Monetha Rest API](/monetha/platform/wiki/Rest-API).
 
-## SignIn
+where `auth_token` is your JWT auth token.
 
-If you are a returning user, call the `users/signin` request
-```
-curl -X POST \
-  https://api.monetha.io/mth/v1/users/signin \
-  -H 'Accept-Encoding: gzip, deflate' \
-  -H 'Content-Type: application/json' \
-  -d '{
-  "verification_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE1NjUzMjkwMTgsImlhdCI6MTU2NTMyODQxOCwiaWQiOjE4NjM2NTUsImNvdW50cnlfY29kZSI6IjAwMDEiLCJjb3VudHJ5X2NvZGVfaXNvIjoiTFQiLCJkZXZpY2VfaWQiOiJhIiwiZGV2aWNlX29zIjoiYW5kcm9pZCIsInBob25lX251bWJlciI6IjYzNDQ1NDczNjI4MDk1In0.Xf9DonU7vKqXiz7W08wfU7wBxnCVC7tHWoYlZLgWSts",
-  "verification_code": "RECEIVED_SMS_CODE"
-}'
-```
+Now this auth token can be used in [Monetha Rest API](/monetha/platform/wiki/Rest-API).
 
 # Authorize from the app
 * Login from the web app: [www.monetha.io/user/login](https://www.monetha.io/user/login)
