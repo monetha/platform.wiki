@@ -1,6 +1,4 @@
 
-[[_TOC_]]
-
 The Monetha API allows developers to integrate our digital identity, wallet and payment gateway features into their products. 
 For accessing the API, a valid JWT token must be passed in all queries in the 'Authorization' header. 
 
