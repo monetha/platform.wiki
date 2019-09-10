@@ -1,1 +1,2 @@
-[HOME](/monetha/platform/wiki) | [Introduction](/monetha/platform/wiki/Introduction) | [Design and Technology](/monetha/platform/wiki/Design-and-Technology) | [Main Features](/monetha/platform/wiki/Main-Features) | [Examples](/monetha/platform/wiki/Examples)
+[Platform](/monetha/platform/wiki) | [Commerce suite](/monetha/platform/wiki/Commerce-Suite)
+
