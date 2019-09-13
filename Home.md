@@ -5,6 +5,8 @@ Monetha is a modular platform for blockchain development. It enables secure and 
 
 The platform can be used by businesses of any size to quickly start their blockchain journey: whether by launching an experiment or an enterprise-grade solution to unlock the value of distributed ledger technology.
 
+![monetha layers](https://github.com/monetha/platform/blob/master/diagrams/framework-layers.png)
+
 ## Challenges for industries
 
 Current sensitive data management and exchange solutions provide lots of complexity both for users and companies, as the result it reduces cooperation, increases inefficiency and costs.
