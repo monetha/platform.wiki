@@ -1,5 +1,5 @@
 
-Commerce suite introduction
+Welcome to Monetha Commerce suite wiki. This is an introduction of a Commerce suite that is built by Monetha. More information for each of the topics can be found by navigating through sidebar on the right.
 
 ## What is Monetha Commerce Suite?
 

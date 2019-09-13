@@ -1,27 +1,42 @@
 
+Welcome to Monetha Platform wiki. Please choose a more specific topic on the sidebar on the right.
 
+Monetha is a modular platform for blockchain development. It enables secure and tamper-proof exchange of public and sensitive information, with a full audit trail, ability to instantly verify data, built-in incentivization and scoring mechanisms.
 
+The platform can be used by businesses of any size to quickly start their blockchain journey: whether by launching an experiment or an enterprise-grade solution to unlock the value of distributed ledger technology.
 
-The wiki is structured as follows:
+## Challenges for industries
 
-- [Platform](/monetha/platform/wiki/)
-- [eCommerce Suite](/monetha/platform/wiki/commerce-suite)
-- [Examples](/monetha/platform/wiki/Examples)
+Current sensitive data management and exchange solutions provide lots of complexity both for users and companies, as the result it reduces cooperation, increases inefficiency and costs.
 
+### Challenges for data owners
 
-Monetha is a modular platform for blockchain development. It enables secure and tamper-proof exchange of public and sensitive information, with a full audit trail, ability to instantly verify data, built-in incentivization and scoring mechanisms. 
+- No ownership and control
+- Data is scattered everywhere
+- Locked to the specific platform
+- Not possible to re-use information from other systems necessity to rebuild it from scratch in new platform
 
-The platform is perfectly suited for creating digital identity solutions, managing siloed data points, and streamlining data exchange within value chains.
+### Challenges for companies
 
-Developers can quickly pick it up and start building functional blockchain applications with our accessible SDKs for common programming languages. 
+- Siloed view on users data
+- Expensive onboarding
+- Complex privacy regulations
+- High security requirements for personal data
+- No collaboration with other businesses
 
-Below are a few of the solutions we have developed using the Monetha Platform.
+There is a strong demand for secure sensitive information management and control.
+One of the many resources: https://selfkey.org/data-breaches-in-2019/
 
-## Reputational Identity
+## Core features
 
-A secure and private way to control the digital identity of entities or assets.
+- Comprehensive data management
+- Rich reporting
+- Productive analytics
 
-**FOR INDIVIDUALS:** a single entity for all their activities: accessible and private, one that they own and control.
+## Core principals
 
-**FOR ORGANIZATIONS:** a decentralized system that is transparent, interoperable and secure. One that makes it easy to exchange and verify information, is difficult to breach, while being up to par with the strictest compliance standarts.
-
+- **Censorship resistant**: the framework is secure, immune to a single point of control or failure.
+- **Universal**: user data (incl. reputation insights) is not tied to a single service provider – it can be used everywhere.
+- **Transferable**: once established, the reputational data can be effortlessly moved across various platforms or service providers.
+- **Transparent**: all interactions with the framework are public and can be verified by anyone.
+- **Secure**: safe for storage and exchange of sensitive information.

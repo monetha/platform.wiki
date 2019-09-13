@@ -1,3 +1,11 @@
+
 - [Home](/monetha/platform/wiki)
-- [Introduction](/monetha/platform/wiki/Introduction)
-- [Examples](/monetha/platform/wiki/Examples)
+- Layers
+  - [Scoring layer](/monetha/platform/wiki)
+    - [Design]
+  - [Verifiable data layer](/monetha/platform/wiki)
+    - [Design](/monetha/platform/wiki/)
+    - [Installation and usage]()
+      - [Golang SDK]()
+      - [Javascript SDK]()
+- [Use cases and Applications](/monetha/platform/wiki/Applications)

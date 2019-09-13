@@ -1,22 +1,20 @@
-This page displays the products and solutions built with the Monetha Platform. It includes both production-ready and Proof-of-Concept projects.
 
-## Web Application
-* Merchant login - [www.monetha.io/user/login](https://www.monetha.io/user/login)
-* Retail cashier login - [www.monetha.io/retail/login](https://www.monetha.io/retail/login)
+## Reputational Identity
+
+A secure and private way to control the digital identity of entities or assets.
+
+**FOR INDIVIDUALS:** a single entity for all their activities: accessible and private, one that they own and control.
+
+**FOR ORGANIZATIONS:** a decentralized system that is transparent, interoperable and secure. One that makes it easy to exchange and verify information, is difficult to breach, while being up to par with the strictest compliance standarts.
+
+## Public fact analyzer
+
+* ICO Analyzer - [icoanalyzer.monetha.io/](https://icoanalyzer.monetha.io/)
+
+## Explorer of Digital identities
+
 * Digital identity scanner - [scanner.monetha.io](https://scanner.monetha.io)
 
-## Android Application
-* Monetha digital identity and crypto wallet app on Android's Play Store - [https://play.google.com/store/apps/details?id=com.monetha.app](https://play.google.com/store/apps/details?id=com.monetha.app)
-## iOS Application
-* Monetha digital identity and crypto wallet app on the iOS App Store - [https://apps.apple.com/app/id1351311808](https://apps.apple.com/app/id1351311808)
+## Shared reporting by multiple parties
 
-## Proof-of-Concept projects
-* ICO Analyzer - [icoanalyzer.monetha.io/](https://icoanalyzer.monetha.io/)
 * UNICEF school connectivity challenge - [unicef-challenge.monetha.io](https://unicef-challenge.monetha.io/)
-
-## Sandbox environment
-* Merchant login - [www.staging.monetha.io/user/login](https://www.staging.monetha.io/user/login)
-* Retail cashier login - [www.staging.monetha.io/retail/login](https://www.staging.monetha.io/retail/login)
-* Mobile Rest API - [https://api.staging.monetha.io/mth](https://api.staging.monetha.io/mth/v1/docs)
-* Gateway Rest API - [https://api.staging.monetha.io/mth-gateway](https://api.staging.monetha.io/mth-gateway/v1/docs)
-* Demonstration store - [www.shop-sandbox.monetha.io](https://shop-sandbox.monetha.io/)
