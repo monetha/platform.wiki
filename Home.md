@@ -27,7 +27,7 @@ Current sensitive data management and exchange solutions provide lots of complex
 - No collaboration with other businesses
 
 There is a strong demand for secure sensitive information management and control.
-One of the many resources: https://selfkey.org/data-breaches-in-2019/
+One of the many resources of data breaches which happened in 2019: https://selfkey.org/data-breaches-in-2019/
 
 ## Core features
 

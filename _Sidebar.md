@@ -3,9 +3,9 @@
 - Layers
   - [Scoring layer](/monetha/platform/wiki)
     - [Design]
-  - [Verifiable data layer](/monetha/platform/wiki)
-    - [Design](/monetha/platform/wiki/)
+  - [Verifiable data layer](/monetha/platform/wiki/Verifiable-data-layer)
+    - [Design](/monetha/platform/wiki/Verifiable-data-layer#Design)
     - [Installation and usage]()
       - [Golang SDK]()
       - [Javascript SDK]()
-- [Use cases and Applications](/monetha/platform/wiki/Applications)
+- [Use cases and Applications](/monetha/platform/wiki/Examples)
