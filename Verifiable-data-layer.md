@@ -5,34 +5,34 @@
     - [Passport owner](#passport-owner)
     - [Fact provider](#fact-provider)
     - [Data requester](#data-requester)
-  - [Smart contracts](#smart-contracts)
-    - [Passport logic](#passport-logic)
-    - [Passport logic registry](#passport-logic-registry)
-    - [Passport](#passport)
-    - [Passport factory](#passport-factory)
-    - [Facts provider registry](#facts-provider-registry)
+  - [Data structure](#data-structure)
+  - [Data exchange](#data-exchange)
+    - [Public data](#public-data)
+    - [Private data](#private-data)
 - [Installation and usage](#installation-and-usage)
 - [Use cases and Applications](#use-cases-and-applications)
 
 ## Abstract
 
-Monetha's Platform verifiable data layer is designed in a way that enables users and companies to securely exchange and manage their data.
+Monetha Platform verifiable data layer is designed in a way that enables users and companies to securely exchange and manage their data.
 
 Verifiable data layer enables to:
 
 - handle private data: encryptions, exchange/transfer;
 - verify source of the data prior exchange of data;
 - granular access to stored data and it's exchange;
-- agility of stored data strucutures;
+- agility of stored data structures;
 
 ## Design
 
-We've created a decetranlization and cryptography driven design in order to achieve the following:
+We have created a decentralization and cryptography driven design in order to achieve the following:
 
 - censorship resistance for all network participants. Owner of his digital identity controls write permission and access to private data stored
 - transparency making any kind of miss-use easily detectable
-- logic of smart contracts is upgradeable
+- upgradeable logic of smart contracts ensuring transparent execution
 - usage of the verifiable data layer is user and developer friendly
+
+We will cover platform [actors](#actors) in scope of the using the platform, [data structure](#data-structure) in order to better understand how EVM is used in order to ensure some of the vital qualities of the platform, and [data exchange](#data-exchange) in order to understand how reading of data is handled.
 
 ### Actors
 
@@ -70,7 +70,9 @@ Key features:
 - Can drive Passport owners incentive to share private data by staking amount of tokens when requesting data
 - Can start a dispute in case if data could not be decrypted
 
-### Smart contracts
+### Data structure
+
+We use smart contracts in order to ensure trust in logic execution between platform users. This as well allows us to achieve level of interoperability between network participants due to the fact that there is a clear interface in order to operate with verifiable data layer.
 
 The main idea behind our implementation is that the **Passport** is the **data storage** owned by users. However all passports share the same contract that handles the logic aka **PassportLogic**.
 
@@ -129,7 +131,7 @@ Current implementation provides generic **key-value storage** structure which co
     mapping(factProviderAddress => mapping(dataPointKey, dataPointValue))
 ```
 
-Currently supported data types:
+Supported data types:
 
 - EVM Storage
   - Address
@@ -138,67 +140,52 @@ Currently supported data types:
   - Boolean
   - String
   - Bytes array
-  - IPFS file reference
-- Trascation Data
+  - File reference to IPFS
+- Transaction Data
   - Bytes array
 
-Each data type has a method for reading, modifing or deleting. While reading operation can be done by anyone. Modification and deletion operations are limited to a **fact provider** who initialized the **data point**.
+Each data type has a method for reading, modifying or deleting. While reading operation can be done by anyone. Modification and deletion operations are limited to a **fact provider** who initialized the **data point**. The whole list of currently supported methods available for each data type is defined in [`IPassportLogic`]([contracts/IPassportLogic.sol](https://github.com/monetha/reputation-contracts/blob/master/contracts/IPassportLogic.sol)).
 
-Currently supported set of methods available dor different data types is defined in [`IPassportLogic`]([contracts/IPassportLogic.sol](https://github.com/monetha/reputation-contracts/blob/master/contracts/IPassportLogic.sol)).
+Contracts that are used
 
-#### Passport logic
+- [`PassportLogic`](contracts/PassportLogic.sol) contract defines upgradable behavior of `Passport` contract, assuming that each version will follow the storage structure of the previous one, but having the chance to add new behavior and/or state variables. Once the `PassportLogic` contract is created, it is registered in `PassportLogicRegistry` so that its logic could be reused later in all the passports that use this registry. Passport owner might decide to use different registry if the logic which is maintained and developed by Monetha does not meet owner's requirementes.
+- [`PassportLogicRegistry`](contracts/PassportLogicRegistry.sol) contract contains versioned registry of passport logic.
+It allows to add new versions of passport logic and set one of the available versions as current, which will be used by all the passports. The registry simplifies the upgrade of the passport logic, leaving it be transparent, and at the same time it does not restrict the passport owner in choosing a registry of passport logic.
+- [`Passport`](contracts/Passport.sol) is a contract owned by the passport owner. It behaves like proxy that delegates
+calls (using `delegatecall`) to current passport logic implementation which is currently set in the `PassportLogicRegistry`. Passport uses `delegatecall` to resolve the requested behaviors, the upgradable passport logic contract's state will be stored in the passport contract itself. Passport owner:
+  - is allowed to change the registry of passport logic;
+  - is allowed to destroy passport;
+  - is allowed to transfer ownership to the new owner. The new owner need to confirm that by claiming ownership;
+- [`PassportFactory`](contracts/PassportFactory.sol) contract allows anyone to deploy a new Reputation passport. To deploy a reputation passport one 
+should call the passport factory's `createPassport()` method. During this call the passport factory deploys a new passport and binds it to the existing `PassportLogicRegistry` contract. It also emits `PassportCreated(address indexed passport, address indexed owner)` event that allows you to get the address of the deployed passport. After the passport contract is deployed, the same account who called the passport factory's `createPassport()` method should additionally call the passport's `claimOwnership()` method to finalize the ownership transfer of the passport.
+- [`FactProviderRegistry`](contracts/FactProviderRegistry.sol) contract behaves like a naming system for the known fact providers. It associates various information (like name, passport address, website) with the fact provider address.
 
-[`PassportLogic`](contracts/PassportLogic.sol) contract defines upgradable behavior of `Passport` contract, assuming that each version will follow the storage structure of the previous one, but having the chance to add new behaviour and/or state variables.
+### Data exchange
 
-Once the `PassportLogic` contract is created, it is registered in `PassportLogicRegistry` so that its logic could be reused later in all the passports that use this registry. Passport owner might decide to use different registry if the logic which is maintained and developed by Monetha does not meet owner's requirementes.
+[Passport](#passport-owner) is used as the main storage of all the data points provided by multiple fact providers and allows it's owner to share this information either in a passive way (aka [public data exchange](#public-data)) or in an active way (aka [private data exchange](#private-data)).
 
-#### Passport logic registry
-  
-[`PassportLogicRegistry`](contracts/PassportLogicRegistry.sol) contract contains versioned registry of passport logic.
-It allows to add new versions of passport logic and set one of the available versions as current, which will be used by all the passports.
+Exchanging data implies interaction. This is where the 3 actors described above interact. Fact provider  write data into Passport and while Data requesters either initialize private data reading or just read the public data from the Passport.
 
-The registry simplifies the upgrade of the passport logic, leaving it be transparent, and at the same time it does not restrict the passport owner in choosing a registry of passport logic.
+![data exchange flow](https://github.com/monetha/platform/blob/master/diagrams/Data%20exchange%20graphic.png)
 
-#### Passport
+#### Public data
 
-[`Passport`](contracts/Passport.sol) is a contract owned by the passport owner. It behaves like proxy that delegates
-calls (using `delegatecall`) to current passport logic implementation which is currently set in the `PassportLogicRegistry`.
+Public data exchange is a censorship resistant way of providing information into a Passport. We use term `public data` to specify that this information is not encrypted thus is readable by anyone who has access to the underlying blockchain.
 
-Given the passport uses `delegatecall` to resolve the requested behaviors, the upgradable passport logic contract's state will be stored in the passport contract itself.
+#### Private data
 
-Passport owner is allowed to change the registry of passport logic, destroy passport or transfer ownership to the new 
-owner (the ownership needs to be claimed).
-
-#### Passport factory
-
-[`PassportFactory`](contracts/PassportFactory.sol) contract allows anyone to deploy a new Reputation passport. To deploy a reputation passport one 
-should call the passport factory's `createPassport()` method. During this call the passport factory deploys a new passport and binds it to the existing `PassportLogicRegistry` contract. It also emits `PassportCreated(address indexed passport, address indexed owner)` event that allows you to get the address of the deployed passport.
-
-After the passport contract is deployed, the same account who called the passport factory's `createPassport()` method should additionally call the passport's `claimOwnership()` method to finalize the ownership transfer of the passport.
-
-#### Facts provider registry
-
-[`FactProviderRegistry`](contracts/FactProviderRegistry.sol) contract behaves like a naming system for the known fact providers.
-
-It associates various information (like name, passport address, website) with the fact provider address. `factProviders` mapping should be used to get this information by the facts provider address:
-
-```solidity
-    struct FactProviderInfo {
-        bool initialized;
-        string name;
-        address reputation_passport;
-        string website;
-    }
-
-    mapping(address => FactProviderInfo) public factProviders;
-```
+TBD
 
 ## Installation and usage
 
 ## Use cases and Applications
 
-If you want to dive in, check out our collection of [tutorials](/monetha/platform/wiki/Exmamples), which will help guide you through your explorations of Monetha Platform.
+TBD
 
-- Reputational identity
+The platform is agile enough to implement different use cases as we are not limiting business to a specific business logic or workflow of how data should be exchanged. Instead we only cover the encryption and transport part of the data exchange. Leaving out any constraints that could limit the adoption of the technology like data structures or data point ownership.
+
+If you want to dive in, check out our collection of [tutorials](/monetha/platform/wiki/Examples), which will help guide you through your explorations of Monetha Platform.
+
+- Reputation identity
 - Multi-party data exchange
 - Transparent and transferable reputation
