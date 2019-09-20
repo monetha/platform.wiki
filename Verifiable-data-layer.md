@@ -6,11 +6,11 @@
     - [Fact provider](#fact-provider)
     - [Data requester](#data-requester)
   - [Smart contracts](#smart-contracts)
-  - [Passport logic](#passport-logic)
-  - [Passport logic registry](#passport-logic-registry)
-  - [Passport](#passport)
-  - [Passport factory](#passport-factory)
-  - [Facts provider registry](#facts-provider-registry)
+    - [Passport logic](#passport-logic)
+    - [Passport logic registry](#passport-logic-registry)
+    - [Passport](#passport)
+    - [Passport factory](#passport-factory)
+    - [Facts provider registry](#facts-provider-registry)
 - [Installation and usage](#installation-and-usage)
 - [Use cases and Applications](#use-cases-and-applications)
 
@@ -72,11 +72,11 @@ Key features:
 
 ### Smart contracts
 
-The main idea behind our implementation is that the **Passport** is the **data storage** owned by users. However all passports share the same contract that handles the logic aka **PassportLogic**. 
+The main idea behind our implementation is that the **Passport** is the **data storage** owned by users. However all passports share the same contract that handles the logic aka **PassportLogic**.
 
-All the methods of the passport logic contract are executed in the context of the data of the passport contract through which they were called using delegate calls.
+All the methods of the passport logic contract are executed in the context of the passport contract using its storage.
 
-Currently implemented model:
+Implemented model:
 
                               ╔═══════════════════╗
           deploys             ║                   ║
@@ -120,50 +120,67 @@ Currently implemented model:
     └─▶║  (owner N)   ║─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ┘
        ╚══════════════╝
 
-### Passport logic
+Current implementation provides generic **key-value storage** structure which could be described with the following pseudo-code
 
-[`PassportLogic`](contracts/PassportLogic.sol) contract defines upgradable behavior of `Passport` contract, assuming that 
-each version will follow the storage structure of the previous one, but having the chance to add new behaviour and/or state variables. 
-Current `PassportLogic` implementation provides generic key-value storage structure. This is an initial set of mappings for 
-each type variable which could be accessed, modified or deleted by fact providers. Information can be saved to storage or as transaction data.
-Data can be accessed by any person, but the facts can be modified or deleted only by the fact provider who has provided them. Currently supported set of methods is defined in 
-[`IPassportLogic`](contracts/IPassportLogic.sol).
+```solidity
+    // factProviderAddress - address of a fact provider
+    // dataPointKey - byte32 representation of the data point key
+    // dataPointValue - value of a supported data type
+    mapping(factProviderAddress => mapping(dataPointKey, dataPointValue))
+```
 
-Once the `PassportLogic` contract is created, it is registered in `PassportLogicRegistry` so that its logic 
-could be reused later in all the passports that use this registry. Passport owner might decide to use different registry if the logic which is maintained and developed by Monetha does not meet owner's requirementes.
+Currently supported data types:
 
-### Passport logic registry
+- EVM Storage
+  - Address
+  - Uint
+  - Int
+  - Boolean
+  - String
+  - Bytes array
+  - IPFS file reference
+- Trascation Data
+  - Bytes array
+
+Each data type has a method for reading, modifing or deleting. While reading operation can be done by anyone. Modification and deletion operations are limited to a **fact provider** who initialized the **data point**.
+
+Currently supported set of methods available dor different data types is defined in [`IPassportLogic`]([contracts/IPassportLogic.sol](https://github.com/monetha/reputation-contracts/blob/master/contracts/IPassportLogic.sol)).
+
+#### Passport logic
+
+[`PassportLogic`](contracts/PassportLogic.sol) contract defines upgradable behavior of `Passport` contract, assuming that each version will follow the storage structure of the previous one, but having the chance to add new behaviour and/or state variables.
+
+Once the `PassportLogic` contract is created, it is registered in `PassportLogicRegistry` so that its logic could be reused later in all the passports that use this registry. Passport owner might decide to use different registry if the logic which is maintained and developed by Monetha does not meet owner's requirementes.
+
+#### Passport logic registry
   
 [`PassportLogicRegistry`](contracts/PassportLogicRegistry.sol) contract contains versioned registry of passport logic.
-It allows to add new versions of passport logic and set one of the available versions as current, which 
-will be used by all the passports. The registry simplifies the upgrade of the passport logic, leaving it be transparent,
-and at the same time it does not restrict the passport owner in choosing a registry of passport logic.
+It allows to add new versions of passport logic and set one of the available versions as current, which will be used by all the passports.
 
-### Passport
+The registry simplifies the upgrade of the passport logic, leaving it be transparent, and at the same time it does not restrict the passport owner in choosing a registry of passport logic.
+
+#### Passport
 
 [`Passport`](contracts/Passport.sol) is a contract owned by the passport owner. It behaves like proxy that delegates
 calls (using `delegatecall`) to current passport logic implementation which is currently set in the `PassportLogicRegistry`.
-Given the passport uses `delegatecall` to resolve the requested behaviors, the upgradable passport logic contract's state
-will be stored in the passport contract itself.
+
+Given the passport uses `delegatecall` to resolve the requested behaviors, the upgradable passport logic contract's state will be stored in the passport contract itself.
 
 Passport owner is allowed to change the registry of passport logic, destroy passport or transfer ownership to the new 
 owner (the ownership needs to be claimed).
 
-### Passport factory
+#### Passport factory
 
 [`PassportFactory`](contracts/PassportFactory.sol) contract allows anyone to deploy a new Reputation passport. To deploy a reputation passport one 
-should call the passport factory's `createPassport()` method. During this call the passport factory deploys a new passport 
-and binds it to the existing `PassportLogicRegistry` contract. It also emits `PassportCreated(address indexed passport, address indexed owner)`
-event that allows you to get the address of the deployed passport.
+should call the passport factory's `createPassport()` method. During this call the passport factory deploys a new passport and binds it to the existing `PassportLogicRegistry` contract. It also emits `PassportCreated(address indexed passport, address indexed owner)` event that allows you to get the address of the deployed passport.
 
-After the passport contract is deployed, the same account who called the passport factory's `createPassport()` method should 
-additionally call the passport's `claimOwnership()` method to finalize the ownership transfer of the passport.
+After the passport contract is deployed, the same account who called the passport factory's `createPassport()` method should additionally call the passport's `claimOwnership()` method to finalize the ownership transfer of the passport.
 
-### Facts provider registry
+#### Facts provider registry
 
 [`FactProviderRegistry`](contracts/FactProviderRegistry.sol) contract behaves like a naming system for the known fact providers.
-It associates various information (like name, passport address, website) with the fact provider address. `factProviders` mapping 
-should be used to get this information by the facts provider address:
+
+It associates various information (like name, passport address, website) with the fact provider address. `factProviders` mapping should be used to get this information by the facts provider address:
 
 ```solidity
     struct FactProviderInfo {
