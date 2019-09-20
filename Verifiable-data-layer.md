@@ -9,8 +9,8 @@
   - [Data exchange](#data-exchange)
     - [Public data](#public-data)
     - [Private data](#private-data)
-- [Installation and usage](#installation-and-usage)
 - [Use cases and Applications](#use-cases-and-applications)
+- [Installation and usage](#installation-and-usage)
 
 ## Abstract
 
@@ -76,7 +76,16 @@ We use smart contracts in order to ensure trust in logic execution between platf
 
 The main idea behind our implementation is that the **Passport** is the **data storage** owned by users. However all passports share the same contract that handles the logic aka **PassportLogic**.
 
-All the methods of the passport logic contract are executed in the context of the passport contract using its storage.
+All the methods of the `PassportLogic` contract are executed in the context of the `Passport` contract using its storage.
+
+To store the data a general **key-value storage** structure is used which could be described with the following pseudo-code
+
+```solidity
+    // factProviderAddress - address of a fact provider
+    // dataPointKey - byte32 representation of the data point key
+    // dataPointValue - value of a supported data type
+    mapping(factProviderAddress => mapping(dataPointKey, dataPointValue))
+```
 
 Implemented model:
 
@@ -122,30 +131,6 @@ Implemented model:
     └─▶║  (owner N)   ║─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ┘
        ╚══════════════╝
 
-Current implementation provides generic **key-value storage** structure which could be described with the following pseudo-code
-
-```solidity
-    // factProviderAddress - address of a fact provider
-    // dataPointKey - byte32 representation of the data point key
-    // dataPointValue - value of a supported data type
-    mapping(factProviderAddress => mapping(dataPointKey, dataPointValue))
-```
-
-Supported data types:
-
-- EVM Storage
-  - Address
-  - Uint
-  - Int
-  - Boolean
-  - String
-  - Bytes array
-  - File reference to IPFS
-- Transaction Data
-  - Bytes array
-
-Each data type has a method for reading, modifying or deleting. While reading operation can be done by anyone. Modification and deletion operations are limited to a **fact provider** who initialized the **data point**. The whole list of currently supported methods available for each data type is defined in [`IPassportLogic`]([contracts/IPassportLogic.sol](https://github.com/monetha/reputation-contracts/blob/master/contracts/IPassportLogic.sol)).
-
 Contracts that are used
 
 - [`PassportLogic`](contracts/PassportLogic.sol) contract defines upgradable behavior of `Passport` contract, assuming that each version will follow the storage structure of the previous one, but having the chance to add new behavior and/or state variables. Once the `PassportLogic` contract is created, it is registered in `PassportLogicRegistry` so that its logic could be reused later in all the passports that use this registry. Passport owner might decide to use different registry if the logic which is maintained and developed by Monetha does not meet owner's requirementes.
@@ -172,11 +157,60 @@ Exchanging data implies interaction. This is where the 3 actors described above 
 
 Public data exchange is a censorship resistant way of providing information into a Passport. We use term `public data` to specify that this information is not encrypted thus is readable by anyone who has access to the underlying blockchain.
 
+Supported data types for public exchange:
+
+- EVM Storage
+  - Address
+  - Uint
+  - Int
+  - Boolean
+  - String
+  - Bytes array
+  - IPFS address
+- Transaction Data
+  - Bytes array
+
+Each data type has a method for reading, modifying or deleting. While reading operation can be done by anyone. Modification and deletion operations are limited to a **fact provider** who initialized the **data point**. The whole list of currently supported methods available for each data type is defined in [`IPassportLogic`]([contracts/IPassportLogic.sol](https://github.com/monetha/reputation-contracts/blob/master/contracts/IPassportLogic.sol)).
+
 #### Private data
 
-TBD
+Private data exchange enables actors to store and read encrypted data. In order to ensure the security of the data exchange all data is stored off-chain as a result sensitive data has only single supported data type - `IPFS address`.
 
-## Installation and usage
+Anyone can request private data from the passport of user. This is achieved by running an interactive protocol between the passport
+owner and the data requester.
+
+How it works:
+
+1. The data requester initiates retrieval of private data from a passport by calling `propose` command. When executing this
+   command, the data requester specifies which fact provider data he wants to read, encrypts exchange key with the passport
+   owner's public key and transfers to the passport the funds that he is willing to pay for the private data.
+
+2. The passport owner receives an event from the Ethereum blockchain or directly from the data requester for the data
+   exchange proposition. If he is satisfied with the proposal, he executes the `accept` command. When executing this command,
+   the passport owner encrypts the data encryption key with the exchange key of data requester and
+   transfers the same amount of funds as the data requester to the passport as a guarantee of the validity of the data encryption key.
+
+   The passport owner has 24 hours to accept private data exchange. 24 hours after the exchange proposition, the data
+   requester can close the proposition and return staked funds back by calling `timeout` command.
+
+3. The data requester receives an event from the Ethereum blockchain or directly from the passport owner about accepted
+   private data exchange. It decrypts the data access key using exchange key and reads private data using `read` command.
+   After that `finish` command is called, which returns all staked funds to the passport owner.
+
+   During the first 24 hours, the `finish` command can only be called by the data requester, after 24 hours anyone can call this command.
+
+4. If it is not possible to decrypt the data, the data requester calls the `dispute` command, revealing the exchange key.
+   The Ethereum contract code identifies the cheater and transfers all staked funds to the party who behaved honestly.
+   The data requester has 24 hours to open a dispute, otherwise the exchange is considered valid and the passport owner
+   can get all staked funds.
+
+This is how it looks in the state diagram:
+
+![PlantUML model](http://www.plantuml.com/plantuml/png/jPF1JWCX48RlFCKSTqtRW_7KWwbH4prfZ3VZWSBiGheB28DjtzujbLGQgscgUmAopFzz0ym2SK-nxvZI4W5xHskG68JNZhGrZBsSlS9uV0cFtZeRKC8Kt7POrSnOGl2wLGJMGAVDWWdUTIXXlfw2vCJ1url4GEXPEPqo6CEGli00jyzt3D_HK5hCIHMkXEAcnNkv6gLYJtdp21mFmLbF3qk3lcPe96nW6Ckx4_IL4EWeGVCq_9KvrmMxASoAwM7c7FGNpDVTPvj9zsZZW0oy8VHmVg4c9tUyHGfR1RbHW3aNYvr72Yyjld9covApqKO7TUHjW4f6hqqxM86Qr0nsd_N0pTeQX2g9vr-AipXiyzswRVRYJrIMEhX8MDMGBKuy6wYM2WsKYY0KSa9P7-dwuoNEKNlvEUfVspeitwJExJ-K48N049hOZROavVkO3SFOTny0)
+
+At any time, the `status` command can be used to get detailed information about the private data exchange.
+
+The following exchange has an academic proof - [Private-data-exchange-protocol-proof.pdf](https://github.com/monetha/platform/blob/master/docuemnts/private-data-exchange-protocol-proof.pdf)
 
 ## Use cases and Applications
 
@@ -189,3 +223,7 @@ If you want to dive in, check out our collection of [tutorials](/monetha/platfor
 - Reputation identity
 - Multi-party data exchange
 - Transparent and transferable reputation
+
+## Installation and usage
+
+TBD
