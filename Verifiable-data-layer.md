@@ -42,7 +42,7 @@ An entity that has an incentive to establish a censorship resistant representati
 Types of Passports:
 
 - Person - employee, application user
-- Item - colelctibles, assets, properties
+- Item - collectibles, assets, properties
 - Legal entity
 
 Key features:
