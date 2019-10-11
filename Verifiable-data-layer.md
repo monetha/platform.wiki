@@ -1,5 +1,4 @@
 
-- [Abstract](#abstract)
 - [Design](#design)
   - [Actors](#actors)
     - [Passport owner](#passport-owner)
@@ -9,9 +8,7 @@
   - [Data exchange](#data-exchange)
     - [Public data](#public-data)
     - [Private data](#private-data)
-- [Use cases](#use-cases)
-
-## Abstract
+- [Installation and usage](#installation-and-usage)
 
 Monetha Platform verifiable data layer is designed in a way that enables users and companies to securely exchange and manage their data.
 
@@ -32,6 +29,8 @@ We have created a decentralization and cryptography driven design in order to ac
 - usage of the verifiable data layer is user and developer friendly
 
 We will cover platform [actors](#actors) in scope of the using the platform, [data structure](#data-structure) in order to better understand how EVM is used in order to ensure some of the vital qualities of the platform, and [data exchange](#data-exchange) in order to understand how reading of data is handled.
+
+![PlantUML model](/assets/architecture.svg)
 
 ### Actors
 
@@ -211,12 +210,4 @@ At any time, the `status` command can be used to get detailed information about 
 
 The following exchange has an academic proof - [Private-data-exchange-protocol-proof.pdf](https://github.com/monetha/platform/blob/master/docuemnts/private-data-exchange-protocol-proof.pdf)
 
-## Use cases
-
-The platform is agile enough to implement different use cases. We are not limiting usage to a specific business logic or data structure. Instead the verifiable data layer only covers the encryption and transport part of the data exchange.
-
-  - Reputation identity. Transferable reputation identity for faster in different services.
-  - Multi-party data exchange. 
-    - Exposure of patient's health data that complies with data privacy laws.
-    - RegTech or GovTech related information exchange between companies.
-
+## Installation and usage
