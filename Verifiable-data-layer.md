@@ -213,13 +213,10 @@ The following exchange has an academic proof - [Private-data-exchange-protocol-p
 
 ## Use cases
 
-The platform is agile enough to implement different use cases as we are not limiting business to a specific business logic or workflow of how data should be exchanged. Instead we only cover the encryption and transport part of the data exchange. Leaving out any constraints that could limit the adoption of the technology like data structures or data point ownership.
+The platform is agile enough to implement different use cases. We are not limiting usage to a specific business logic or data structure. Instead the verifiable data layer only covers the encryption and transport part of the data exchange.
 
-If you want to dive in, check out our collection of [tutorials](/monetha/platform/wiki/Examples), which will help guide you through your explorations of Monetha Platform.
+  - Reputation identity. Transferable reputation identity for faster in different services.
+  - Multi-party data exchange. 
+    - Exposure of patient's health data that complies with data privacy laws.
+    - RegTech or GovTech related information exchange between companies.
 
-- B2C
-  - Reputation identity. Transferable reputation identity for faster onboarding.
-  - Multi-party data exchange. Exposure of patient's health data that complies with data privacy laws.
-- B2B
-  - Multi-party data exchange. RegTech or GovTech related information exchange.
-  - 
