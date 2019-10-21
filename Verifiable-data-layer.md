@@ -30,7 +30,7 @@ We have created a decentralization and cryptography driven design in order to ac
 
 We will cover platform [actors](#actors) in scope of the using the platform, [data structure](#data-structure) in order to better understand how EVM is used in order to ensure some of the vital qualities of the platform, and [data exchange](#data-exchange) in order to understand how reading of data is handled.
 
-![Architecture](https://github.com/monetha/platform/blob/master/diagrams/architecture.svg)
+![Architecture](https://github.com/monetha/platform/raw/master/diagrams/architecture.png)
 
 ### Actors
 
