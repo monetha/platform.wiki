@@ -1,18 +1,7 @@
 
-- [Design](#design)
-  - [Actors](#actors)
-    - [Passport owner](#passport-owner)
-    - [Fact provider](#fact-provider)
-    - [Data requester](#data-requester)
-  - [Data structure](#data-structure)
-  - [Data exchange](#data-exchange)
-    - [Public data](#public-data)
-    - [Private data](#private-data)
-- [Installation and usage](#installation-and-usage)
+Monetha platform Verifiable Data Layer is designed in a way that enables users and companies to securely exchange and manage their data.
 
-Monetha Platform verifiable data layer is designed in a way that enables users and companies to securely exchange and manage their data.
-
-Verifiable data layer enables to:
+Verifiable Data Layer enables to:
 
 - handle private data: encryptions, exchange/transfer;
 - verify source of the data prior exchange of data;
@@ -149,7 +138,7 @@ should call the passport factory's `createPassport()` method. During this call t
 
 Exchanging data implies interaction. This is where the 3 actors described above interact. Fact provider  write data into Passport  while Data requesters either initialize private data reading or just read the public data from the Passport.
 
-![data exchange flow](https://github.com/monetha/platform/blob/master/diagrams/Data%20exchange%20graphic.png)
+![data exchange flow](https://github.com/monetha/platform/raw/master/diagrams/Data%20exchange%20graphic.png)
 
 #### Public data
 
