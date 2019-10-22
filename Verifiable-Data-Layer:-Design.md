@@ -198,5 +198,3 @@ This is how it looks in the state diagram:
 At any time, the `status` command can be used to get detailed information about the private data exchange.
 
 The following exchange has an academic proof - [Private-data-exchange-protocol-proof.pdf](https://github.com/monetha/platform/blob/master/docuemnts/private-data-exchange-protocol-proof.pdf)
-
-## Installation and usage
